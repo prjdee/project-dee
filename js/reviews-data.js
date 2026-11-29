@@ -68,14 +68,14 @@ const communityReviews = [
     },
     {
         "id": 7,
-        "author": "Luovodifaberge",
-        "username": "Luovodifaberge",
-        "avatar": "https://i1.sndcdn.com/avatars-zyhlae8iPBwhabcu-63uPbw-large.jpg",
-        "comment": "figo!",
+        "author": "Kakarottomax",
+        "username": "Kakarottomax",
+        "avatar": "https://i1.sndcdn.com/avatars-M2kfvS4HNTMvwi58-W3TYaw-large.jpg",
+        "comment": "Nice sounds, awesome work, keep going mate 👍🏻",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-10-15"
+        "date": "2026-11-28"
     },
     {
         "id": 8,
@@ -101,14 +101,14 @@ const communityReviews = [
     },
     {
         "id": 10,
-        "author": "Roman Zegbaum",
-        "username": "ElektRoman The Biomind",
-        "avatar": "https://i1.sndcdn.com/avatars-9a1emOXt9hzmzQHb-NN9n1A-large.jpg",
-        "comment": "The vocals really took me by surprise, but this track has wodnerful synthesizer elements",
+        "author": "Chris",
+        "username": "STRAHLWERK // Welpino",
+        "avatar": "https://i1.sndcdn.com/avatars-1BovRktqfhNp9ZfE-ToAZHA-large.jpg",
+        "comment": "Yes this has some serious grooves!",
         "trackTitle": "Threshold | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/threshold",
         "trackThumb": "https://i1.sndcdn.com/artworks-UY8bg5P5oMoPJQlq-sWVghg-t500x500.jpg",
-        "date": "2026-10-12"
+        "date": "2026-11-29"
     },
     {
         "id": 11,
@@ -288,14 +288,14 @@ const communityReviews = [
     },
     {
         "id": 27,
-        "author": "Jonas Bergström",
-        "username": "GeezyorK",
-        "avatar": "https://i1.sndcdn.com/avatars-hiI74ZKD2pRoNRQL-eU1CnA-large.jpg",
-        "comment": "Massive sounding production here. Mighty",
+        "author": "Drellic",
+        "username": "Drellic",
+        "avatar": "https://i1.sndcdn.com/avatars-sgyc7ToluGRi4KNw-OyI03w-large.jpg",
+        "comment": "Epic tune!!! I like this!!! Great job guys!!",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-10-11"
+        "date": "2026-11-28"
     },
     {
         "id": 28,
@@ -321,14 +321,14 @@ const communityReviews = [
     },
     {
         "id": 30,
-        "author": "Yavesprimo",
-        "username": "Yavesprimo",
-        "avatar": "https://i1.sndcdn.com/avatars-VyFRXcN45wBz4m21-7dcq9g-large.jpg",
-        "comment": "sexy",
+        "author": "Evil-Pollution",
+        "username": "Evil-Pollution",
+        "avatar": "https://i1.sndcdn.com/avatars-Iz3JnjMzWAgZySsz-Svyq5g-large.jpg",
+        "comment": "Pulsating energy and great attention to detail. Everything sits nicely with vocals and melodic elements 🔥🔊🎧👏😎💣👌🖤",
         "trackTitle": "Threshold | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/threshold",
         "trackThumb": "https://i1.sndcdn.com/artworks-UY8bg5P5oMoPJQlq-sWVghg-t500x500.jpg",
-        "date": "2026-09-30"
+        "date": "2026-11-28"
     },
     {
         "id": 31,
@@ -345,7 +345,7 @@ const communityReviews = [
         "id": 32,
         "author": "Zawley",
         "username": "Zawley",
-        "avatar": "https://i1.sndcdn.com/avatars-xpQM6UizvtqEGJ0J-Uj0Yug-large.jpg",
+        "avatar": "https://i1.sndcdn.com/avatars-4PaisTxd7L8DIyrL-6SCRzg-large.jpg",
         "comment": "Got me fishing pumping over here",
         "trackTitle": "Catch the Sun | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/thesun",
@@ -486,14 +486,14 @@ const communityReviews = [
     },
     {
         "id": 45,
-        "author": "Music that tells stories, and brings emotions",
-        "username": "Piamime",
-        "avatar": "https://i1.sndcdn.com/avatars-ynIymyHSprMMcwTh-xL3cPw-large.jpg",
-        "comment": "dis hard 🔉",
+        "author": "Arthur deBerardinis",
+        "username": "Sweetest Taboo",
+        "avatar": "https://i1.sndcdn.com/avatars-y5W0hRulWKHk1Hny-z97BUg-large.jpg",
+        "comment": "This one is proper epic",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-10-11"
+        "date": "2026-11-28"
     },
     {
         "id": 46,
@@ -519,14 +519,14 @@ const communityReviews = [
     },
     {
         "id": 48,
-        "author": "Khaos Creator",
-        "username": "Khaos Creator",
-        "avatar": "https://i1.sndcdn.com/avatars-QYriw83UO1MyzVFI-ECYPyQ-large.jpg",
-        "comment": "smooth af 🙌",
+        "author": "Vexesiy5",
+        "username": "Vexesiy5",
+        "avatar": "https://i1.sndcdn.com/avatars-fdzRTimaQR10Sgqb-Cyjapw-large.jpg",
+        "comment": "Wow, I love the energy on this one. the rhythm is addictive. the sound has great depth. do you plan more tracks in this style?",
         "trackTitle": "Threshold | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/threshold",
         "trackThumb": "https://i1.sndcdn.com/artworks-UY8bg5P5oMoPJQlq-sWVghg-t500x500.jpg",
-        "date": "2026-09-21"
+        "date": "2026-11-28"
     },
     {
         "id": 49,
@@ -631,7 +631,7 @@ const communityReviews = [
         "id": 58,
         "author": "DJ TONIX",
         "username": "DJ TONIX",
-        "avatar": "https://i1.sndcdn.com/avatars-vV4uxOXtXKTF2I7X-J5YigA-large.jpg",
+        "avatar": "https://i1.sndcdn.com/avatars-aS4E4aixLIFQybRj-8BSTSg-large.jpg",
         "comment": "This has a really satisfying atmosphere from beginning to end. Great combination of sounds, energy, and musical ideas throughout the track.",
         "trackTitle": "The 5th Element (November Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/thefifth",
@@ -684,14 +684,14 @@ const communityReviews = [
     },
     {
         "id": 63,
-        "author": "Tom",
-        "username": "dalaitom",
-        "avatar": "https://i1.sndcdn.com/avatars-O5ygjaJLCkNBoxoZ-zKdSeg-large.jpg",
-        "comment": "cool",
+        "author": "Julian Aesthetious",
+        "username": "JRistheILLest",
+        "avatar": "https://i1.sndcdn.com/avatars-OFhAaWKu0xwgQ9ub-VPzsJA-large.jpg",
+        "comment": "Def a new type of sound!",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-10-11"
+        "date": "2026-11-28"
     },
     {
         "id": 64,
@@ -717,14 +717,14 @@ const communityReviews = [
     },
     {
         "id": 66,
-        "author": "Hagar Shay",
-        "username": "Hagar Shay",
-        "avatar": "https://i1.sndcdn.com/avatars-Ols2Gm2gVRNTvURz-SaIilA-large.jpg",
-        "comment": "The baseline gives this great momentum",
+        "author": "Klangtier",
+        "username": "Klangtier",
+        "avatar": "https://i1.sndcdn.com/avatars-weXDXCdsXM1qfMRw-lKExHg-large.jpg",
+        "comment": "so the moon was only the threshold, curious where next season takes you after this one",
         "trackTitle": "Threshold | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/threshold",
         "trackThumb": "https://i1.sndcdn.com/artworks-UY8bg5P5oMoPJQlq-sWVghg-t500x500.jpg",
-        "date": "2026-09-18"
+        "date": "2026-11-28"
     },
     {
         "id": 67,
@@ -774,7 +774,7 @@ const communityReviews = [
         "id": 71,
         "author": "Zawley",
         "username": "Zawley",
-        "avatar": "https://i1.sndcdn.com/avatars-xpQM6UizvtqEGJ0J-Uj0Yug-large.jpg",
+        "avatar": "https://i1.sndcdn.com/avatars-4PaisTxd7L8DIyrL-6SCRzg-large.jpg",
         "comment": "This song is making me flow through time just right",
         "trackTitle": "The Flow of Time",
         "trackUrl": "https://soundcloud.com/theprojectdee/theflow",
@@ -785,7 +785,7 @@ const communityReviews = [
         "id": 72,
         "author": "DJ TONIX",
         "username": "DJ TONIX",
-        "avatar": "https://i1.sndcdn.com/avatars-vV4uxOXtXKTF2I7X-J5YigA-large.jpg",
+        "avatar": "https://i1.sndcdn.com/avatars-aS4E4aixLIFQybRj-8BSTSg-large.jpg",
         "comment": "I like how this track balances its energy with the atmosphere. Nothing feels unnecessarily complicated, but there is still enough going on to keep the listening experience interesting. Really well put together!",
         "trackTitle": "The Pressure",
         "trackUrl": "https://soundcloud.com/theprojectdee/pressure",
@@ -871,14 +871,14 @@ const communityReviews = [
     },
     {
         "id": 80,
-        "author": "Feeras",
-        "username": "Feeras",
-        "avatar": "https://i1.sndcdn.com/avatars-FqGZqghu2h8z8Xfy-O8l5zA-large.jpg",
-        "comment": "Great energy on this one, the groove really pulls you in from the first bar!",
+        "author": "Luovodifaberge",
+        "username": "Luovodifaberge",
+        "avatar": "https://i1.sndcdn.com/avatars-zyhlae8iPBwhabcu-63uPbw-large.jpg",
+        "comment": "figo!",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-10-10"
+        "date": "2026-10-15"
     },
     {
         "id": 81,
@@ -904,14 +904,14 @@ const communityReviews = [
     },
     {
         "id": 83,
-        "author": "craig jones",
-        "username": "Onizanka 鬼残歌",
-        "avatar": "https://i1.sndcdn.com/avatars-4ZiS2TdwOj7y9Fkc-OWBdoA-large.jpg",
-        "comment": "straight gold 🙌",
+        "author": "Roman Zegbaum",
+        "username": "ElektRoman The Biomind",
+        "avatar": "https://i1.sndcdn.com/avatars-9a1emOXt9hzmzQHb-NN9n1A-large.jpg",
+        "comment": "The vocals really took me by surprise, but this track has wodnerful synthesizer elements",
         "trackTitle": "Threshold | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/threshold",
         "trackThumb": "https://i1.sndcdn.com/artworks-UY8bg5P5oMoPJQlq-sWVghg-t500x500.jpg",
-        "date": "2026-09-18"
+        "date": "2026-10-12"
     },
     {
         "id": 84,
@@ -1047,14 +1047,14 @@ const communityReviews = [
     },
     {
         "id": 96,
-        "author": "Tannova",
-        "username": "Tannova",
-        "avatar": "https://i1.sndcdn.com/avatars-FqOzJjgVNRqQF7s0-zOLqOA-large.jpg",
-        "comment": "nice work man great tune wow love it",
+        "author": "Jonas Bergström",
+        "username": "GeezyorK",
+        "avatar": "https://i1.sndcdn.com/avatars-hiI74ZKD2pRoNRQL-eU1CnA-large.jpg",
+        "comment": "Massive sounding production here. Mighty",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-10-01"
+        "date": "2026-10-11"
     },
     {
         "id": 97,
@@ -1080,14 +1080,14 @@ const communityReviews = [
     },
     {
         "id": 99,
-        "author": "Nova Shevlin",
-        "username": "UniKast Radio",
-        "avatar": "https://i1.sndcdn.com/avatars-phjpYDUEhDPzuYzz-KgGPvA-large.jpg",
-        "comment": "I like the vibe here fam! Keep up the good work",
+        "author": "Yavesprimo",
+        "username": "Yavesprimo",
+        "avatar": "https://i1.sndcdn.com/avatars-VyFRXcN45wBz4m21-7dcq9g-large.jpg",
+        "comment": "sexy",
         "trackTitle": "Threshold | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/threshold",
         "trackThumb": "https://i1.sndcdn.com/artworks-UY8bg5P5oMoPJQlq-sWVghg-t500x500.jpg",
-        "date": "2026-09-18"
+        "date": "2026-09-30"
     },
     {
         "id": 100,
@@ -1212,14 +1212,14 @@ const communityReviews = [
     },
     {
         "id": 111,
-        "author": "R I C H B I T O M U S I C",
-        "username": "M U S I C",
-        "avatar": "https://i1.sndcdn.com/avatars-vGNLc4A6rr6DiKuO-vSujiw-large.jpg",
-        "comment": "Superb",
+        "author": "Music that tells stories, and brings emotions",
+        "username": "Piamime",
+        "avatar": "https://i1.sndcdn.com/avatars-ynIymyHSprMMcwTh-xL3cPw-large.jpg",
+        "comment": "dis hard 🔉",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-09-29"
+        "date": "2026-10-11"
     },
     {
         "id": 112,
@@ -1245,14 +1245,14 @@ const communityReviews = [
     },
     {
         "id": 114,
-        "author": "Syngo",
-        "username": "Syngo",
-        "avatar": "https://i1.sndcdn.com/avatars-ZbySydmJiyGYQoaN-JTE7pw-large.jpg",
-        "comment": "nice",
+        "author": "Khaos Creator",
+        "username": "Khaos Creator",
+        "avatar": "https://i1.sndcdn.com/avatars-QYriw83UO1MyzVFI-ECYPyQ-large.jpg",
+        "comment": "smooth af 🙌",
         "trackTitle": "Threshold | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/threshold",
         "trackThumb": "https://i1.sndcdn.com/artworks-UY8bg5P5oMoPJQlq-sWVghg-t500x500.jpg",
-        "date": "2026-09-14"
+        "date": "2026-09-21"
     },
     {
         "id": 115,
@@ -1346,7 +1346,7 @@ const communityReviews = [
         "id": 123,
         "author": "Gerhard Andreas Schreiber",
         "username": "OCTAVE PLATEAU",
-        "avatar": "https://i1.sndcdn.com/avatars-jPzDrL8zdz6ufxQj-RPGNKA-large.jpg",
+        "avatar": "https://i1.sndcdn.com/avatars-V6S19CxhM6T4cwRm-HHHJCw-large.jpg",
         "comment": "quality",
         "trackTitle": "Drifting the city | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/drifting26",
@@ -1377,14 +1377,14 @@ const communityReviews = [
     },
     {
         "id": 126,
-        "author": "Rbh1",
-        "username": "HXsoundZ™",
-        "avatar": "https://i1.sndcdn.com/avatars-SqxHa9oVvM2qjgWu-TuOGyA-large.jpg",
-        "comment": "Heat 😎",
+        "author": "Tom",
+        "username": "dalaitom",
+        "avatar": "https://i1.sndcdn.com/avatars-O5ygjaJLCkNBoxoZ-zKdSeg-large.jpg",
+        "comment": "cool",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-09-28"
+        "date": "2026-10-11"
     },
     {
         "id": 127,
@@ -1410,14 +1410,14 @@ const communityReviews = [
     },
     {
         "id": 129,
-        "author": "Ingwer Jensen",
-        "username": "Grenzfrequenz",
-        "avatar": "https://i1.sndcdn.com/avatars-000023104384-6e1y8w-large.jpg",
-        "comment": "very nice composition and production 🤯❤️",
+        "author": "Hagar Shay",
+        "username": "Hagar Shay",
+        "avatar": "https://i1.sndcdn.com/avatars-Ols2Gm2gVRNTvURz-SaIilA-large.jpg",
+        "comment": "The baseline gives this great momentum",
         "trackTitle": "Threshold | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/threshold",
         "trackThumb": "https://i1.sndcdn.com/artworks-UY8bg5P5oMoPJQlq-sWVghg-t500x500.jpg",
-        "date": "2026-08-26"
+        "date": "2026-09-18"
     },
     {
         "id": 130,
@@ -1542,14 +1542,14 @@ const communityReviews = [
     },
     {
         "id": 141,
-        "author": "EgoVerus",
-        "username": "EgoVerus",
-        "avatar": "https://i1.sndcdn.com/avatars-e4XfOwUjWqyfU3rJ-2TIQrA-large.jpg",
-        "comment": "An exceptionally original composition. An interesting blend of styles.",
+        "author": "Feeras",
+        "username": "Feeras",
+        "avatar": "https://i1.sndcdn.com/avatars-FqGZqghu2h8z8Xfy-O8l5zA-large.jpg",
+        "comment": "Great energy on this one, the groove really pulls you in from the first bar!",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-09-27"
+        "date": "2026-10-10"
     },
     {
         "id": 142,
@@ -1575,14 +1575,14 @@ const communityReviews = [
     },
     {
         "id": 144,
-        "author": "Michael Meyer",
-        "username": "DJ Mandala",
-        "avatar": "https://i1.sndcdn.com/avatars-t8eFjyERzFXiqzvq-H8LwJA-large.jpg",
-        "comment": "fresh drop 🔁",
+        "author": "craig jones",
+        "username": "Onizanka 鬼残歌",
+        "avatar": "https://i1.sndcdn.com/avatars-4ZiS2TdwOj7y9Fkc-OWBdoA-large.jpg",
+        "comment": "straight gold 🙌",
         "trackTitle": "Threshold | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/threshold",
         "trackThumb": "https://i1.sndcdn.com/artworks-UY8bg5P5oMoPJQlq-sWVghg-t500x500.jpg",
-        "date": "2026-08-17"
+        "date": "2026-09-18"
     },
     {
         "id": 145,
@@ -1665,7 +1665,7 @@ const communityReviews = [
         "id": 152,
         "author": "Zawley",
         "username": "Zawley",
-        "avatar": "https://i1.sndcdn.com/avatars-xpQM6UizvtqEGJ0J-Uj0Yug-large.jpg",
+        "avatar": "https://i1.sndcdn.com/avatars-4PaisTxd7L8DIyrL-6SCRzg-large.jpg",
         "comment": "Got a nice rhythm to it for sure",
         "trackTitle": "November Shift | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/novembershift",
@@ -1707,14 +1707,14 @@ const communityReviews = [
     },
     {
         "id": 156,
-        "author": "ROSSCO",
-        "username": "ROSSCO",
-        "avatar": "https://i1.sndcdn.com/avatars-wxo4L3Yyx88d1ldh-QfCNnQ-large.jpg",
-        "comment": "certified heat",
+        "author": "Tannova",
+        "username": "Tannova",
+        "avatar": "https://i1.sndcdn.com/avatars-FqOzJjgVNRqQF7s0-zOLqOA-large.jpg",
+        "comment": "nice work man great tune wow love it",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-09-27"
+        "date": "2026-10-01"
     },
     {
         "id": 157,
@@ -1740,14 +1740,14 @@ const communityReviews = [
     },
     {
         "id": 159,
-        "author": "AKA Mudlark ^",
-        "username": "AKA Mudlark ^",
-        "avatar": "https://i1.sndcdn.com/avatars-EMS2dg42vlOz2TVU-dSC55A-large.jpg",
-        "comment": "wicked tune 🔥",
+        "author": "Nova Shevlin",
+        "username": "UniKast Radio",
+        "avatar": "https://i1.sndcdn.com/avatars-phjpYDUEhDPzuYzz-KgGPvA-large.jpg",
+        "comment": "I like the vibe here fam! Keep up the good work",
         "trackTitle": "Threshold | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/threshold",
         "trackThumb": "https://i1.sndcdn.com/artworks-UY8bg5P5oMoPJQlq-sWVghg-t500x500.jpg",
-        "date": "2026-08-17"
+        "date": "2026-09-18"
     },
     {
         "id": 160,
@@ -1808,7 +1808,7 @@ const communityReviews = [
         "id": 165,
         "author": "Zawley",
         "username": "Zawley",
-        "avatar": "https://i1.sndcdn.com/avatars-xpQM6UizvtqEGJ0J-Uj0Yug-large.jpg",
+        "avatar": "https://i1.sndcdn.com/avatars-4PaisTxd7L8DIyrL-6SCRzg-large.jpg",
         "comment": "This tune is exactly what i was lookong for🔥🙏",
         "trackTitle": "The Jar of Anansi | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/anansijar",
@@ -1863,7 +1863,7 @@ const communityReviews = [
         "id": 170,
         "author": "Zawley",
         "username": "Zawley",
-        "avatar": "https://i1.sndcdn.com/avatars-xpQM6UizvtqEGJ0J-Uj0Yug-large.jpg",
+        "avatar": "https://i1.sndcdn.com/avatars-4PaisTxd7L8DIyrL-6SCRzg-large.jpg",
         "comment": "Duch a fun track, good job",
         "trackTitle": "Vertigine | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/vertigine2035",
@@ -1872,14 +1872,14 @@ const communityReviews = [
     },
     {
         "id": 171,
-        "author": "K-Netik",
-        "username": "K-Netik",
-        "avatar": "https://i1.sndcdn.com/avatars-Aysrw1y7GHiwfkF8-XgGTyQ-large.jpg",
-        "comment": "full send",
+        "author": "R I C H B I T O M U S I C",
+        "username": "M U S I C",
+        "avatar": "https://i1.sndcdn.com/avatars-vGNLc4A6rr6DiKuO-vSujiw-large.jpg",
+        "comment": "Superb",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-09-27"
+        "date": "2026-09-29"
     },
     {
         "id": 172,
@@ -1905,14 +1905,14 @@ const communityReviews = [
     },
     {
         "id": 174,
-        "author": "Johan F. Langhendries",
-        "username": "Abstinent Dazzle Music Productions",
-        "avatar": "https://i1.sndcdn.com/avatars-8qFTrEtj0Vb99Y7U-ynGSbQ-large.jpg",
-        "comment": "Tune",
+        "author": "Syngo",
+        "username": "Syngo",
+        "avatar": "https://i1.sndcdn.com/avatars-ZbySydmJiyGYQoaN-JTE7pw-large.jpg",
+        "comment": "nice",
         "trackTitle": "Threshold | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/threshold",
         "trackThumb": "https://i1.sndcdn.com/artworks-UY8bg5P5oMoPJQlq-sWVghg-t500x500.jpg",
-        "date": "2026-08-17"
+        "date": "2026-09-14"
     },
     {
         "id": 175,
@@ -2037,14 +2037,14 @@ const communityReviews = [
     },
     {
         "id": 186,
-        "author": "guittim",
-        "username": "guittim",
-        "avatar": "https://i1.sndcdn.com/avatars-PVTR5wN5IYVyXzEY-rjTe2g-large.jpg",
-        "comment": "chrystal clear produced and powerful track, great composition!",
+        "author": "Rbh1",
+        "username": "HXsoundZ™",
+        "avatar": "https://i1.sndcdn.com/avatars-SqxHa9oVvM2qjgWu-TuOGyA-large.jpg",
+        "comment": "Heat 😎",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-09-27"
+        "date": "2026-09-28"
     },
     {
         "id": 187,
@@ -2070,14 +2070,14 @@ const communityReviews = [
     },
     {
         "id": 189,
-        "author": "Chriss Chross",
-        "username": "ChrissChross",
-        "avatar": "https://i1.sndcdn.com/avatars-Jz8PsYhFqBfVBgIk-8qwPSw-large.jpg",
-        "comment": "uplifting",
+        "author": "Ingwer Jensen",
+        "username": "Grenzfrequenz",
+        "avatar": "https://i1.sndcdn.com/avatars-000023104384-6e1y8w-large.jpg",
+        "comment": "very nice composition and production 🤯❤️",
         "trackTitle": "Threshold | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/threshold",
         "trackThumb": "https://i1.sndcdn.com/artworks-UY8bg5P5oMoPJQlq-sWVghg-t500x500.jpg",
-        "date": "2026-08-14"
+        "date": "2026-08-26"
     },
     {
         "id": 190,
@@ -2149,7 +2149,7 @@ const communityReviews = [
         "id": 196,
         "author": "DJ TONIX",
         "username": "DJ TONIX",
-        "avatar": "https://i1.sndcdn.com/avatars-vV4uxOXtXKTF2I7X-J5YigA-large.jpg",
+        "avatar": "https://i1.sndcdn.com/avatars-aS4E4aixLIFQybRj-8BSTSg-large.jpg",
         "comment": "Really impressive work here. The sound selection is on point, and the track has a nice identity that makes it stand out. Looking forward to hearing more from you.",
         "trackTitle": "Drifting the city | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/drifting26",
@@ -2180,10 +2180,10 @@ const communityReviews = [
     },
     {
         "id": 199,
-        "author": "KRT Production",
-        "username": "BBAM",
-        "avatar": "https://i1.sndcdn.com/avatars-xgtFE1mQaya1UYVy-YInE5g-large.jpg",
-        "comment": "absolute gold",
+        "author": "EgoVerus",
+        "username": "EgoVerus",
+        "avatar": "https://i1.sndcdn.com/avatars-e4XfOwUjWqyfU3rJ-2TIQrA-large.jpg",
+        "comment": "An exceptionally original composition. An interesting blend of styles.",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
@@ -2193,7 +2193,7 @@ const communityReviews = [
         "id": 200,
         "author": "Zawley",
         "username": "Zawley",
-        "avatar": "https://i1.sndcdn.com/avatars-xpQM6UizvtqEGJ0J-Uj0Yug-large.jpg",
+        "avatar": "https://i1.sndcdn.com/avatars-4PaisTxd7L8DIyrL-6SCRzg-large.jpg",
         "comment": "Yessir you killed it ya ya yesssss",
         "trackTitle": "Japan Sinks (Sakyo Komatsu Tribute) | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/jpsinks",
@@ -2213,14 +2213,14 @@ const communityReviews = [
     },
     {
         "id": 202,
-        "author": "retro to the present",
-        "username": "analogstoy",
-        "avatar": "https://i1.sndcdn.com/avatars-wV4OXz7DMnpzfCzy-WpMCTg-large.jpg",
-        "comment": "Supertight production, good synths and vocals!",
+        "author": "Michael Meyer",
+        "username": "DJ Mandala",
+        "avatar": "https://i1.sndcdn.com/avatars-t8eFjyERzFXiqzvq-H8LwJA-large.jpg",
+        "comment": "fresh drop 🔁",
         "trackTitle": "Threshold | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/threshold",
         "trackThumb": "https://i1.sndcdn.com/artworks-UY8bg5P5oMoPJQlq-sWVghg-t500x500.jpg",
-        "date": "2026-08-14"
+        "date": "2026-08-17"
     },
     {
         "id": 203,
@@ -2301,10 +2301,10 @@ const communityReviews = [
     },
     {
         "id": 210,
-        "author": "KRT Production",
-        "username": "KRT Production",
-        "avatar": "https://i1.sndcdn.com/avatars-SXbacvZ3UrAOoI1K-QHyyFQ-large.jpg",
-        "comment": "magical 🔥",
+        "author": "ROSSCO",
+        "username": "ROSSCO",
+        "avatar": "https://i1.sndcdn.com/avatars-wxo4L3Yyx88d1ldh-QfCNnQ-large.jpg",
+        "comment": "certified heat",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
@@ -2334,14 +2334,14 @@ const communityReviews = [
     },
     {
         "id": 213,
-        "author": "Andrew Brower",
-        "username": "LoNeWolF (Inc.)",
-        "avatar": "https://i1.sndcdn.com/avatars-hPu8dsQMu1cheiVu-fHOeIw-large.jpg",
-        "comment": "crazy good 👏",
+        "author": "AKA Mudlark ^",
+        "username": "AKA Mudlark ^",
+        "avatar": "https://i1.sndcdn.com/avatars-EMS2dg42vlOz2TVU-dSC55A-large.jpg",
+        "comment": "wicked tune 🔥",
         "trackTitle": "Threshold | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/threshold",
         "trackThumb": "https://i1.sndcdn.com/artworks-UY8bg5P5oMoPJQlq-sWVghg-t500x500.jpg",
-        "date": "2026-08-14"
+        "date": "2026-08-17"
     },
     {
         "id": 214,
@@ -2422,10 +2422,10 @@ const communityReviews = [
     },
     {
         "id": 221,
-        "author": "KRT Production",
-        "username": "NUR",
-        "avatar": "https://i1.sndcdn.com/avatars-Svzz22CMA0wyGVv1-z4sBPQ-large.jpg",
-        "comment": "this is it 😍",
+        "author": "K-Netik",
+        "username": "K-Netik",
+        "avatar": "https://i1.sndcdn.com/avatars-Aysrw1y7GHiwfkF8-XgGTyQ-large.jpg",
+        "comment": "full send",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
@@ -2455,14 +2455,14 @@ const communityReviews = [
     },
     {
         "id": 224,
-        "author": "DJ Rituala",
-        "username": "DJ Rituala (Progressive Techno Girl)",
-        "avatar": "https://i1.sndcdn.com/avatars-fQgSyzjjOMQ1lW3O-k66RNQ-large.jpg",
-        "comment": "I like how the voice sounds and the melody resonates well.",
+        "author": "Johan F. Langhendries",
+        "username": "Abstinent Dazzle Music Productions",
+        "avatar": "https://i1.sndcdn.com/avatars-8qFTrEtj0Vb99Y7U-ynGSbQ-large.jpg",
+        "comment": "Tune",
         "trackTitle": "Threshold | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/threshold",
         "trackThumb": "https://i1.sndcdn.com/artworks-UY8bg5P5oMoPJQlq-sWVghg-t500x500.jpg",
-        "date": "2026-08-11"
+        "date": "2026-08-17"
     },
     {
         "id": 225,
@@ -2532,14 +2532,14 @@ const communityReviews = [
     },
     {
         "id": 231,
-        "author": "Sativadiva",
-        "username": "Sativadiva",
-        "avatar": "https://i1.sndcdn.com/avatars-43V1zyEkQzeATG3p-N1gktg-large.jpg",
-        "comment": "This is so fucking sexy I can’t 😙",
+        "author": "guittim",
+        "username": "guittim",
+        "avatar": "https://i1.sndcdn.com/avatars-PVTR5wN5IYVyXzEY-rjTe2g-large.jpg",
+        "comment": "chrystal clear produced and powerful track, great composition!",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-09-26"
+        "date": "2026-09-27"
     },
     {
         "id": 232,
@@ -2565,14 +2565,14 @@ const communityReviews = [
     },
     {
         "id": 234,
-        "author": "Sativadiva",
-        "username": "Sativadiva",
-        "avatar": "https://i1.sndcdn.com/avatars-43V1zyEkQzeATG3p-N1gktg-large.jpg",
-        "comment": "i fw this",
+        "author": "Chriss Chross",
+        "username": "ChrissChross",
+        "avatar": "https://i1.sndcdn.com/avatars-Jz8PsYhFqBfVBgIk-8qwPSw-large.jpg",
+        "comment": "uplifting",
         "trackTitle": "Threshold | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/threshold",
         "trackThumb": "https://i1.sndcdn.com/artworks-UY8bg5P5oMoPJQlq-sWVghg-t500x500.jpg",
-        "date": "2026-08-11"
+        "date": "2026-08-14"
     },
     {
         "id": 235,
@@ -2642,14 +2642,14 @@ const communityReviews = [
     },
     {
         "id": 241,
-        "author": "I AM®",
-        "username": "I AM®",
-        "avatar": "https://i1.sndcdn.com/avatars-zNzdyArqeozIe0aU-R9pZxg-large.jpg",
-        "comment": "Sweet musical journey for sure",
+        "author": "KRT Production",
+        "username": "BBAM",
+        "avatar": "https://i1.sndcdn.com/avatars-xgtFE1mQaya1UYVy-YInE5g-large.jpg",
+        "comment": "absolute gold",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-09-26"
+        "date": "2026-09-27"
     },
     {
         "id": 242,
@@ -2666,7 +2666,7 @@ const communityReviews = [
         "id": 243,
         "author": "Zawley",
         "username": "Zawley",
-        "avatar": "https://i1.sndcdn.com/avatars-xpQM6UizvtqEGJ0J-Uj0Yug-large.jpg",
+        "avatar": "https://i1.sndcdn.com/avatars-4PaisTxd7L8DIyrL-6SCRzg-large.jpg",
         "comment": "Vibes, straught vibes. Thats all I gotta say🔥🕺",
         "trackTitle": "CATS | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/cats",
@@ -2675,14 +2675,14 @@ const communityReviews = [
     },
     {
         "id": 244,
-        "author": "W K",
-        "username": "KAMYCZKOVA",
-        "avatar": "https://i1.sndcdn.com/avatars-QoymyGXI7ueBNgZx-eMyAmg-large.jpg",
-        "comment": "real talent 😎",
+        "author": "retro to the present",
+        "username": "analogstoy",
+        "avatar": "https://i1.sndcdn.com/avatars-wV4OXz7DMnpzfCzy-WpMCTg-large.jpg",
+        "comment": "Supertight production, good synths and vocals!",
         "trackTitle": "Threshold | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/threshold",
         "trackThumb": "https://i1.sndcdn.com/artworks-UY8bg5P5oMoPJQlq-sWVghg-t500x500.jpg",
-        "date": "2026-08-11"
+        "date": "2026-08-14"
     },
     {
         "id": 245,
@@ -2752,14 +2752,14 @@ const communityReviews = [
     },
     {
         "id": 251,
-        "author": "Lil Zaiyan",
-        "username": "Lil Zaiyan",
-        "avatar": "https://i1.sndcdn.com/avatars-hgvWz7yA9ZSEs1Gg-LeLbRA-large.jpg",
-        "comment": "This is a good energetic electro track.",
+        "author": "KRT Production",
+        "username": "KRT Production",
+        "avatar": "https://i1.sndcdn.com/avatars-SXbacvZ3UrAOoI1K-QHyyFQ-large.jpg",
+        "comment": "magical 🔥",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-09-26"
+        "date": "2026-09-27"
     },
     {
         "id": 252,
@@ -2785,14 +2785,14 @@ const communityReviews = [
     },
     {
         "id": 254,
-        "author": "FALLEN PREVAIL",
-        "username": "FALLEN PREVAIL",
-        "avatar": "https://i1.sndcdn.com/avatars-lngyGDOmXyIQfwjO-OzGvFw-large.jpg",
-        "comment": "great sound amazing structure and this track is very well put together",
+        "author": "Andrew Brower",
+        "username": "LoNeWolF (Inc.)",
+        "avatar": "https://i1.sndcdn.com/avatars-hPu8dsQMu1cheiVu-fHOeIw-large.jpg",
+        "comment": "crazy good 👏",
         "trackTitle": "Threshold | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/threshold",
         "trackThumb": "https://i1.sndcdn.com/artworks-UY8bg5P5oMoPJQlq-sWVghg-t500x500.jpg",
-        "date": "2026-08-11"
+        "date": "2026-08-14"
     },
     {
         "id": 255,
@@ -2862,14 +2862,14 @@ const communityReviews = [
     },
     {
         "id": 261,
-        "author": "Khaos Creator",
-        "username": "Khaos Creator",
-        "avatar": "https://i1.sndcdn.com/avatars-QYriw83UO1MyzVFI-ECYPyQ-large.jpg",
-        "comment": "booming 💯",
+        "author": "KRT Production",
+        "username": "NUR",
+        "avatar": "https://i1.sndcdn.com/avatars-Svzz22CMA0wyGVv1-z4sBPQ-large.jpg",
+        "comment": "this is it 😍",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-09-25"
+        "date": "2026-09-27"
     },
     {
         "id": 262,
@@ -2895,10 +2895,10 @@ const communityReviews = [
     },
     {
         "id": 264,
-        "author": "Bass Nomad®",
-        "username": "Bass Nomad®",
-        "avatar": "https://i1.sndcdn.com/avatars-JptEYN03uhKJ94kQ-aeZ1OQ-large.jpg",
-        "comment": "Good track, well mastered, good sound.",
+        "author": "DJ Rituala",
+        "username": "DJ Rituala (Progressive Techno Girl)",
+        "avatar": "https://i1.sndcdn.com/avatars-fQgSyzjjOMQ1lW3O-k66RNQ-large.jpg",
+        "comment": "I like how the voice sounds and the melody resonates well.",
         "trackTitle": "Threshold | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/threshold",
         "trackThumb": "https://i1.sndcdn.com/artworks-UY8bg5P5oMoPJQlq-sWVghg-t500x500.jpg",
@@ -2972,14 +2972,14 @@ const communityReviews = [
     },
     {
         "id": 271,
-        "author": "Zawley",
-        "username": "Zawley",
-        "avatar": "https://i1.sndcdn.com/avatars-xpQM6UizvtqEGJ0J-Uj0Yug-large.jpg",
-        "comment": "Im a sucker for choirs and strings🔥🔥🔥",
+        "author": "Sativadiva",
+        "username": "Sativadiva",
+        "avatar": "https://i1.sndcdn.com/avatars-43V1zyEkQzeATG3p-N1gktg-large.jpg",
+        "comment": "This is so fucking sexy I can’t 😙",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-09-25"
+        "date": "2026-09-26"
     },
     {
         "id": 272,
@@ -3005,14 +3005,14 @@ const communityReviews = [
     },
     {
         "id": 274,
-        "author": "Leonhardt März",
-        "username": "Leonhardt März",
-        "avatar": "https://i1.sndcdn.com/avatars-aHQBLcKKLFcpu3Ip-4ZwzCA-large.jpg",
-        "comment": "cool progressions in this track",
+        "author": "Sativadiva",
+        "username": "Sativadiva",
+        "avatar": "https://i1.sndcdn.com/avatars-43V1zyEkQzeATG3p-N1gktg-large.jpg",
+        "comment": "i fw this",
         "trackTitle": "Threshold | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/threshold",
         "trackThumb": "https://i1.sndcdn.com/artworks-UY8bg5P5oMoPJQlq-sWVghg-t500x500.jpg",
-        "date": "2026-08-10"
+        "date": "2026-08-11"
     },
     {
         "id": 275,
