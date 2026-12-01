@@ -257,9 +257,9 @@ const youtubeCatalog = [
     },
     {
         "id": "aAHWUcpEeKc",
-        "title": "Catch the Sun",
-        "full_title": "Catch the Sun #summer2026 #uplifting #edm",
-        "published": "2026-08-11",
+        "title": "",
+        "full_title": "",
+        "published": "2026-01-01",
         "thumb": "https://img.youtube.com/vi/aAHWUcpEeKc/hqdefault.jpg",
         "genre": "RELEASE"
     },
