@@ -684,7 +684,7 @@ const communityReviews = [
     },
     {
         "id": 63,
-        "author": "Julian Aesthetious",
+        "author": "Julian",
         "username": "JRistheILLest",
         "avatar": "https://i1.sndcdn.com/avatars-OFhAaWKu0xwgQ9ub-VPzsJA-large.jpg",
         "comment": "Def a new type of sound!",
@@ -2257,7 +2257,7 @@ const communityReviews = [
     },
     {
         "id": 206,
-        "author": "Chris DIESEL MOTION RECORDS © ®",
+        "author": "Chris DIESEL BEATS © ® DIESEL MOTION RECORDS © ®",
         "username": "TheDieselman",
         "avatar": "https://i1.sndcdn.com/avatars-g3mrP9Ph0WklwyyV-qSj0tA-large.jpg",
         "comment": "straight art",
@@ -2598,7 +2598,7 @@ const communityReviews = [
     },
     {
         "id": 237,
-        "author": "Chris DIESEL MOTION RECORDS © ®",
+        "author": "Chris DIESEL BEATS © ® DIESEL MOTION RECORDS © ®",
         "username": "TheDieselman",
         "avatar": "https://i1.sndcdn.com/avatars-g3mrP9Ph0WklwyyV-qSj0tA-large.jpg",
         "comment": "top shelf",
