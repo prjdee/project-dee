@@ -2,25 +2,25 @@
 const communityReviews = [
     {
         "id": 1,
-        "author": "KRT Production",
-        "username": "KRT Production",
-        "avatar": "https://i1.sndcdn.com/avatars-SXbacvZ3UrAOoI1K-QHyyFQ-large.jpg",
-        "comment": "proper tune",
+        "author": "Resazat Ay",
+        "username": "Resazat",
+        "avatar": "https://i1.sndcdn.com/avatars-fiJ6W3WXEqL2jPsO-ucYcCA-large.jpg",
+        "comment": "love this",
         "trackTitle": "Mir | Mир",
         "trackUrl": "https://soundcloud.com/theprojectdee/mir",
         "trackThumb": "https://i1.sndcdn.com/artworks-40TOhJBBJOCMG456-BdLMAw-t500x500.jpg",
-        "date": "2026-12-08"
+        "date": "2026-12-09"
     },
     {
         "id": 2,
-        "author": "psychḗἰατρός ᛗeᚱw",
-        "username": "Merw",
-        "avatar": "https://i1.sndcdn.com/avatars-TGiFIpG7loCYXVjA-bGj5YA-large.jpg",
-        "comment": "Dancing with Amanda on the Beach with some mojito , chill atmo",
+        "author": "AGGRO",
+        "username": "AGGRO",
+        "avatar": "https://i1.sndcdn.com/avatars-fCqAr0GjsRwbeTpH-zYujKw-large.jpg",
+        "comment": "nice track man love that",
         "trackTitle": "The Jar of Anansi | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/anansijar",
         "trackThumb": "https://i1.sndcdn.com/artworks-9qisMRXFj0ILQthK-1K3M2g-t500x500.jpg",
-        "date": "2026-11-28"
+        "date": "2026-12-08"
     },
     {
         "id": 3,
@@ -233,25 +233,25 @@ const communityReviews = [
     },
     {
         "id": 22,
-        "author": "Khaos Creator",
-        "username": "Khaos Creator",
-        "avatar": "https://i1.sndcdn.com/avatars-QYriw83UO1MyzVFI-ECYPyQ-large.jpg",
-        "comment": "love it 💯",
+        "author": "Frank Visosky",
+        "username": "Frank Zozky",
+        "avatar": "https://i1.sndcdn.com/avatars-Agni3c6GuJMSLrvl-RBNlfg-large.jpg",
+        "comment": "a whole mood 💯",
         "trackTitle": "Mir | Mир",
         "trackUrl": "https://soundcloud.com/theprojectdee/mir",
         "trackThumb": "https://i1.sndcdn.com/artworks-40TOhJBBJOCMG456-BdLMAw-t500x500.jpg",
-        "date": "2026-12-07"
+        "date": "2026-12-09"
     },
     {
         "id": 23,
-        "author": "FREE DOWNLOADS",
-        "username": "Bunshin Records",
-        "avatar": "https://i1.sndcdn.com/avatars-EdJGQJfh39mniFyH-lvL8nQ-large.jpg",
-        "comment": "Love for the deep bouncey mood and top vocals ;)",
+        "author": "psychḗἰατρός ᛗeᚱw",
+        "username": "Merw",
+        "avatar": "https://i1.sndcdn.com/avatars-TGiFIpG7loCYXVjA-bGj5YA-large.jpg",
+        "comment": "Dancing with Amanda on the Beach with some mojito , chill atmo",
         "trackTitle": "The Jar of Anansi | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/anansijar",
         "trackThumb": "https://i1.sndcdn.com/artworks-9qisMRXFj0ILQthK-1K3M2g-t500x500.jpg",
-        "date": "2026-11-27"
+        "date": "2026-11-28"
     },
     {
         "id": 24,
@@ -442,21 +442,21 @@ const communityReviews = [
     },
     {
         "id": 41,
-        "author": "23 4L",
-        "username": "23 4L",
-        "avatar": "https://i1.sndcdn.com/avatars-OXTsz61tsPHmdkqL-ysh5mg-large.jpg",
-        "comment": "hits hard 🔥",
+        "author": "Rbh1",
+        "username": "HXsoundZ™",
+        "avatar": "https://i1.sndcdn.com/avatars-ajiJEUyyTVjgsZj1-o1zMvw-large.jpg",
+        "comment": "beautiful 🔉",
         "trackTitle": "Mir | Mир",
         "trackUrl": "https://soundcloud.com/theprojectdee/mir",
         "trackThumb": "https://i1.sndcdn.com/artworks-40TOhJBBJOCMG456-BdLMAw-t500x500.jpg",
-        "date": "2026-12-07"
+        "date": "2026-12-09"
     },
     {
         "id": 42,
-        "author": "Juan Fco. Bueno",
-        "username": "Juan Fco. Bueno",
-        "avatar": "https://i1.sndcdn.com/avatars-CeiwpRt9Xs1QHl9z-7KLqGQ-large.jpg",
-        "comment": "Estupendo tema.",
+        "author": "FREE DOWNLOADS",
+        "username": "Bunshin Records",
+        "avatar": "https://i1.sndcdn.com/avatars-EdJGQJfh39mniFyH-lvL8nQ-large.jpg",
+        "comment": "Love for the deep bouncey mood and top vocals ;)",
         "trackTitle": "The Jar of Anansi | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/anansijar",
         "trackThumb": "https://i1.sndcdn.com/artworks-9qisMRXFj0ILQthK-1K3M2g-t500x500.jpg",
@@ -651,21 +651,21 @@ const communityReviews = [
     },
     {
         "id": 60,
-        "author": "Mitchel Branston",
-        "username": "Umshini Wena",
-        "avatar": "https://i1.sndcdn.com/avatars-DMQFrirA29xRyJyz-Ms7cOg-large.jpg",
-        "comment": "Sick track with a beautiful message nuce one",
+        "author": "Roman Zegbaum",
+        "username": "ElektRoman The Biomind",
+        "avatar": "https://i1.sndcdn.com/avatars-atk0GTkARMhOH1aK-LCWv2Q-large.jpg",
+        "comment": "Wonderful synthesozer sounds adding up to a cool track!",
         "trackTitle": "Mir | Mир",
         "trackUrl": "https://soundcloud.com/theprojectdee/mir",
         "trackThumb": "https://i1.sndcdn.com/artworks-40TOhJBBJOCMG456-BdLMAw-t500x500.jpg",
-        "date": "2026-12-07"
+        "date": "2026-12-08"
     },
     {
         "id": 61,
-        "author": "Rig Diver",
-        "username": "RigDiver",
-        "avatar": "https://i1.sndcdn.com/avatars-COaJF9XdkgQrbkYX-0VFpWg-large.jpg",
-        "comment": "beautifully put together, great lyrics and melody. playlisted",
+        "author": "Juan Fco. Bueno",
+        "username": "Juan Fco. Bueno",
+        "avatar": "https://i1.sndcdn.com/avatars-CeiwpRt9Xs1QHl9z-7KLqGQ-large.jpg",
+        "comment": "Estupendo tema.",
         "trackTitle": "The Jar of Anansi | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/anansijar",
         "trackThumb": "https://i1.sndcdn.com/artworks-9qisMRXFj0ILQthK-1K3M2g-t500x500.jpg",
@@ -860,21 +860,21 @@ const communityReviews = [
     },
     {
         "id": 79,
-        "author": "RB",
-        "username": "RB",
-        "avatar": "https://i1.sndcdn.com/avatars-XAJ6AQQWaKgoDx2n-WZRKZQ-large.jpg",
-        "comment": "yoooo",
+        "author": "AGGRO",
+        "username": "AGGRO",
+        "avatar": "https://i1.sndcdn.com/avatars-fCqAr0GjsRwbeTpH-zYujKw-large.jpg",
+        "comment": "trop bien nice ça haha hihi haha",
         "trackTitle": "Mir | Mир",
         "trackUrl": "https://soundcloud.com/theprojectdee/mir",
         "trackThumb": "https://i1.sndcdn.com/artworks-40TOhJBBJOCMG456-BdLMAw-t500x500.jpg",
-        "date": "2026-12-07"
+        "date": "2026-12-08"
     },
     {
         "id": 80,
-        "author": "Jonas Bergström",
-        "username": "GeezyorK",
-        "avatar": "https://i1.sndcdn.com/avatars-hiI74ZKD2pRoNRQL-eU1CnA-large.jpg",
-        "comment": "This one is top notch sounding. Great work",
+        "author": "Rig Diver",
+        "username": "RigDiver",
+        "avatar": "https://i1.sndcdn.com/avatars-COaJF9XdkgQrbkYX-0VFpWg-large.jpg",
+        "comment": "beautifully put together, great lyrics and melody. playlisted",
         "trackTitle": "The Jar of Anansi | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/anansijar",
         "trackThumb": "https://i1.sndcdn.com/artworks-9qisMRXFj0ILQthK-1K3M2g-t500x500.jpg",
@@ -1058,25 +1058,25 @@ const communityReviews = [
     },
     {
         "id": 97,
-        "author": "Aka Natty Rebel (Selecta) *  KSB-PROJECT  *",
-        "username": "KillaSoundBoy",
-        "avatar": "https://i1.sndcdn.com/avatars-r9LfyTzwVzz43ifF-iJo7tQ-large.jpg",
-        "comment": "nice",
+        "author": "KRT Production",
+        "username": "KRT Production",
+        "avatar": "https://i1.sndcdn.com/avatars-SXbacvZ3UrAOoI1K-QHyyFQ-large.jpg",
+        "comment": "proper tune",
         "trackTitle": "Mir | Mир",
         "trackUrl": "https://soundcloud.com/theprojectdee/mir",
         "trackThumb": "https://i1.sndcdn.com/artworks-40TOhJBBJOCMG456-BdLMAw-t500x500.jpg",
-        "date": "2026-12-07"
+        "date": "2026-12-08"
     },
     {
         "id": 98,
-        "author": "KRT Production",
-        "username": "BBAM",
-        "avatar": "https://i1.sndcdn.com/avatars-xgtFE1mQaya1UYVy-YInE5g-large.jpg",
-        "comment": "woow super 🤯",
+        "author": "Jonas Bergström",
+        "username": "GeezyorK",
+        "avatar": "https://i1.sndcdn.com/avatars-hiI74ZKD2pRoNRQL-eU1CnA-large.jpg",
+        "comment": "This one is top notch sounding. Great work",
         "trackTitle": "The Jar of Anansi | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/anansijar",
         "trackThumb": "https://i1.sndcdn.com/artworks-9qisMRXFj0ILQthK-1K3M2g-t500x500.jpg",
-        "date": "2026-11-22"
+        "date": "2026-11-27"
     },
     {
         "id": 99,
@@ -1256,10 +1256,10 @@ const communityReviews = [
     },
     {
         "id": 115,
-        "author": "Deep Progressive Future  House",
-        "username": "PAS-RISKY",
-        "avatar": "https://i1.sndcdn.com/avatars-V9FqSyln95OhccnB-UO9aKQ-large.jpg",
-        "comment": "Fantastique.. tres bon travail mon ami.. félicitations. Cheers 🍻",
+        "author": "Khaos Creator",
+        "username": "Khaos Creator",
+        "avatar": "https://i1.sndcdn.com/avatars-QYriw83UO1MyzVFI-ECYPyQ-large.jpg",
+        "comment": "love it 💯",
         "trackTitle": "Mir | Mир",
         "trackUrl": "https://soundcloud.com/theprojectdee/mir",
         "trackThumb": "https://i1.sndcdn.com/artworks-40TOhJBBJOCMG456-BdLMAw-t500x500.jpg",
@@ -1267,10 +1267,10 @@ const communityReviews = [
     },
     {
         "id": 116,
-        "author": "Resazat Ay",
-        "username": "Resazat",
-        "avatar": "https://i1.sndcdn.com/avatars-fiJ6W3WXEqL2jPsO-ucYcCA-large.jpg",
-        "comment": "Yes 🙌",
+        "author": "KRT Production",
+        "username": "BBAM",
+        "avatar": "https://i1.sndcdn.com/avatars-xgtFE1mQaya1UYVy-YInE5g-large.jpg",
+        "comment": "woow super 🤯",
         "trackTitle": "The Jar of Anansi | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/anansijar",
         "trackThumb": "https://i1.sndcdn.com/artworks-9qisMRXFj0ILQthK-1K3M2g-t500x500.jpg",
@@ -1454,10 +1454,10 @@ const communityReviews = [
     },
     {
         "id": 133,
-        "author": "Kakarottomax",
-        "username": "Kakarottomax",
-        "avatar": "https://i1.sndcdn.com/avatars-M2kfvS4HNTMvwi58-W3TYaw-large.jpg",
-        "comment": "Good",
+        "author": "23 4L",
+        "username": "23 4L",
+        "avatar": "https://i1.sndcdn.com/avatars-OXTsz61tsPHmdkqL-ysh5mg-large.jpg",
+        "comment": "hits hard 🔥",
         "trackTitle": "Mir | Mир",
         "trackUrl": "https://soundcloud.com/theprojectdee/mir",
         "trackThumb": "https://i1.sndcdn.com/artworks-40TOhJBBJOCMG456-BdLMAw-t500x500.jpg",
@@ -1465,10 +1465,10 @@ const communityReviews = [
     },
     {
         "id": 134,
-        "author": "Sativadiva",
-        "username": "Sativadiva",
-        "avatar": "https://i1.sndcdn.com/avatars-43V1zyEkQzeATG3p-N1gktg-large.jpg",
-        "comment": "Idk who Anansi is but i want in that jar too 👀😜 the spiders make it look like a good time. Also this slaps m!",
+        "author": "Resazat Ay",
+        "username": "Resazat",
+        "avatar": "https://i1.sndcdn.com/avatars-fiJ6W3WXEqL2jPsO-ucYcCA-large.jpg",
+        "comment": "Yes 🙌",
         "trackTitle": "The Jar of Anansi | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/anansijar",
         "trackThumb": "https://i1.sndcdn.com/artworks-9qisMRXFj0ILQthK-1K3M2g-t500x500.jpg",
@@ -1641,10 +1641,10 @@ const communityReviews = [
     },
     {
         "id": 150,
-        "author": "ROSSCO",
-        "username": "ROSSCO",
-        "avatar": "https://i1.sndcdn.com/avatars-wxo4L3Yyx88d1ldh-QfCNnQ-large.jpg",
-        "comment": "nice drop 🎵",
+        "author": "Mitchel Branston",
+        "username": "Umshini Wena",
+        "avatar": "https://i1.sndcdn.com/avatars-DMQFrirA29xRyJyz-Ms7cOg-large.jpg",
+        "comment": "Sick track with a beautiful message nuce one",
         "trackTitle": "Mir | Mир",
         "trackUrl": "https://soundcloud.com/theprojectdee/mir",
         "trackThumb": "https://i1.sndcdn.com/artworks-40TOhJBBJOCMG456-BdLMAw-t500x500.jpg",
@@ -1652,10 +1652,10 @@ const communityReviews = [
     },
     {
         "id": 151,
-        "author": "Randy Juneau",
-        "username": "JunoMusik",
-        "avatar": "https://i1.sndcdn.com/avatars-Gv2mbiYAa3ji18VG-AyodMQ-large.jpg",
-        "comment": "Nice use of instruments on this. Feels familiar but totally enjoyable.",
+        "author": "Sativadiva",
+        "username": "Sativadiva",
+        "avatar": "https://i1.sndcdn.com/avatars-43V1zyEkQzeATG3p-N1gktg-large.jpg",
+        "comment": "Idk who Anansi is but i want in that jar too 👀😜 the spiders make it look like a good time. Also this slaps m!",
         "trackTitle": "The Jar of Anansi | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/anansijar",
         "trackThumb": "https://i1.sndcdn.com/artworks-9qisMRXFj0ILQthK-1K3M2g-t500x500.jpg",
@@ -1817,10 +1817,10 @@ const communityReviews = [
     },
     {
         "id": 166,
-        "author": "LEKS BEATS",
-        "username": "LEKS BEATS",
-        "avatar": "https://i1.sndcdn.com/avatars-9iNm0eBCvVFXxrGs-mYI59Q-large.jpg",
-        "comment": "Oooh that is dope ! That bass is sick !!",
+        "author": "RB",
+        "username": "RB",
+        "avatar": "https://i1.sndcdn.com/avatars-XAJ6AQQWaKgoDx2n-WZRKZQ-large.jpg",
+        "comment": "yoooo",
         "trackTitle": "Mir | Mир",
         "trackUrl": "https://soundcloud.com/theprojectdee/mir",
         "trackThumb": "https://i1.sndcdn.com/artworks-40TOhJBBJOCMG456-BdLMAw-t500x500.jpg",
@@ -1828,10 +1828,10 @@ const communityReviews = [
     },
     {
         "id": 167,
-        "author": "I AM®",
-        "username": "I AM®",
-        "avatar": "https://i1.sndcdn.com/avatars-DBQBTmQiyzPR5bEz-s2y5Aw-large.jpg",
-        "comment": "Wow you know how to make dope",
+        "author": "Randy Juneau",
+        "username": "JunoMusik",
+        "avatar": "https://i1.sndcdn.com/avatars-Gv2mbiYAa3ji18VG-AyodMQ-large.jpg",
+        "comment": "Nice use of instruments on this. Feels familiar but totally enjoyable.",
         "trackTitle": "The Jar of Anansi | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/anansijar",
         "trackThumb": "https://i1.sndcdn.com/artworks-9qisMRXFj0ILQthK-1K3M2g-t500x500.jpg",
@@ -1993,10 +1993,10 @@ const communityReviews = [
     },
     {
         "id": 182,
-        "author": "gd&tm",
-        "username": "gd&tm",
-        "avatar": "https://i1.sndcdn.com/avatars-000166627244-ma849j-large.jpg",
-        "comment": "Tune 👍",
+        "author": "Aka Natty Rebel (Selecta) *  KSB-PROJECT  *",
+        "username": "KillaSoundBoy",
+        "avatar": "https://i1.sndcdn.com/avatars-r9LfyTzwVzz43ifF-iJo7tQ-large.jpg",
+        "comment": "nice",
         "trackTitle": "Mir | Mир",
         "trackUrl": "https://soundcloud.com/theprojectdee/mir",
         "trackThumb": "https://i1.sndcdn.com/artworks-40TOhJBBJOCMG456-BdLMAw-t500x500.jpg",
@@ -2004,14 +2004,14 @@ const communityReviews = [
     },
     {
         "id": 183,
-        "author": "Zawley",
-        "username": "Zawley",
-        "avatar": "https://i1.sndcdn.com/avatars-4PaisTxd7L8DIyrL-6SCRzg-large.jpg",
-        "comment": "This tune is exactly what i was lookong for🔥🙏",
+        "author": "I AM®",
+        "username": "I AM®",
+        "avatar": "https://i1.sndcdn.com/avatars-DBQBTmQiyzPR5bEz-s2y5Aw-large.jpg",
+        "comment": "Wow you know how to make dope",
         "trackTitle": "The Jar of Anansi | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/anansijar",
         "trackThumb": "https://i1.sndcdn.com/artworks-9qisMRXFj0ILQthK-1K3M2g-t500x500.jpg",
-        "date": "2026-11-20"
+        "date": "2026-11-22"
     },
     {
         "id": 184,
@@ -2169,10 +2169,10 @@ const communityReviews = [
     },
     {
         "id": 198,
-        "author": "KRT Production",
-        "username": "BBAM",
-        "avatar": "https://i1.sndcdn.com/avatars-xgtFE1mQaya1UYVy-YInE5g-large.jpg",
-        "comment": "all the feels 🙌",
+        "author": "Deep Progressive Future  House",
+        "username": "PAS-RISKY",
+        "avatar": "https://i1.sndcdn.com/avatars-V9FqSyln95OhccnB-UO9aKQ-large.jpg",
+        "comment": "Fantastique.. tres bon travail mon ami.. félicitations. Cheers 🍻",
         "trackTitle": "Mir | Mир",
         "trackUrl": "https://soundcloud.com/theprojectdee/mir",
         "trackThumb": "https://i1.sndcdn.com/artworks-40TOhJBBJOCMG456-BdLMAw-t500x500.jpg",
@@ -2180,14 +2180,14 @@ const communityReviews = [
     },
     {
         "id": 199,
-        "author": "Arthur deBerardinis",
-        "username": "Sweetest Taboo",
-        "avatar": "https://i1.sndcdn.com/avatars-y5W0hRulWKHk1Hny-z97BUg-large.jpg",
-        "comment": "nice vocal work, solid track",
+        "author": "Zawley",
+        "username": "Zawley",
+        "avatar": "https://i1.sndcdn.com/avatars-4PaisTxd7L8DIyrL-6SCRzg-large.jpg",
+        "comment": "This tune is exactly what i was lookong for🔥🙏",
         "trackTitle": "The Jar of Anansi | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/anansijar",
         "trackThumb": "https://i1.sndcdn.com/artworks-9qisMRXFj0ILQthK-1K3M2g-t500x500.jpg",
-        "date": "2026-11-19"
+        "date": "2026-11-20"
     },
     {
         "id": 200,
@@ -2323,10 +2323,10 @@ const communityReviews = [
     },
     {
         "id": 212,
-        "author": "Arthur deBerardinis",
-        "username": "Sweetest Taboo",
-        "avatar": "https://i1.sndcdn.com/avatars-y5W0hRulWKHk1Hny-z97BUg-large.jpg",
-        "comment": "Solid work you did here",
+        "author": "Kakarottomax",
+        "username": "Kakarottomax",
+        "avatar": "https://i1.sndcdn.com/avatars-M2kfvS4HNTMvwi58-W3TYaw-large.jpg",
+        "comment": "Good",
         "trackTitle": "Mir | Mир",
         "trackUrl": "https://soundcloud.com/theprojectdee/mir",
         "trackThumb": "https://i1.sndcdn.com/artworks-40TOhJBBJOCMG456-BdLMAw-t500x500.jpg",
@@ -2334,10 +2334,10 @@ const communityReviews = [
     },
     {
         "id": 213,
-        "author": "DJ Rituala",
-        "username": "DJ Rituala (Progressive Techno Girl)",
-        "avatar": "https://i1.sndcdn.com/avatars-fQgSyzjjOMQ1lW3O-k66RNQ-large.jpg",
-        "comment": "Supported 👌",
+        "author": "Arthur deBerardinis",
+        "username": "Sweetest Taboo",
+        "avatar": "https://i1.sndcdn.com/avatars-y5W0hRulWKHk1Hny-z97BUg-large.jpg",
+        "comment": "nice vocal work, solid track",
         "trackTitle": "The Jar of Anansi | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/anansijar",
         "trackThumb": "https://i1.sndcdn.com/artworks-9qisMRXFj0ILQthK-1K3M2g-t500x500.jpg",
@@ -2466,21 +2466,21 @@ const communityReviews = [
     },
     {
         "id": 225,
-        "author": "Harmonia At Night",
-        "username": "Harmonia At Night",
-        "avatar": "https://i1.sndcdn.com/avatars-000140583453-338nvj-large.jpg",
-        "comment": "uplifting 💎",
+        "author": "ROSSCO",
+        "username": "ROSSCO",
+        "avatar": "https://i1.sndcdn.com/avatars-wxo4L3Yyx88d1ldh-QfCNnQ-large.jpg",
+        "comment": "nice drop 🎵",
         "trackTitle": "Mir | Mир",
         "trackUrl": "https://soundcloud.com/theprojectdee/mir",
         "trackThumb": "https://i1.sndcdn.com/artworks-40TOhJBBJOCMG456-BdLMAw-t500x500.jpg",
-        "date": "2026-12-06"
+        "date": "2026-12-07"
     },
     {
         "id": 226,
-        "author": "Cesar Rodriguez",
-        "username": "Cesar Rodriguez",
-        "avatar": "https://i1.sndcdn.com/avatars-ubwFk9sUTsLlE5X6-IDBx9Q-large.jpg",
-        "comment": "i love it",
+        "author": "DJ Rituala",
+        "username": "DJ Rituala (Progressive Techno Girl)",
+        "avatar": "https://i1.sndcdn.com/avatars-fQgSyzjjOMQ1lW3O-k66RNQ-large.jpg",
+        "comment": "Supported 👌",
         "trackTitle": "The Jar of Anansi | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/anansijar",
         "trackThumb": "https://i1.sndcdn.com/artworks-9qisMRXFj0ILQthK-1K3M2g-t500x500.jpg",
@@ -2598,21 +2598,21 @@ const communityReviews = [
     },
     {
         "id": 237,
-        "author": "Sativadiva",
-        "username": "Sativadiva",
-        "avatar": "https://i1.sndcdn.com/avatars-43V1zyEkQzeATG3p-N1gktg-large.jpg",
-        "comment": "That sexy voice omg I need this",
-        "trackTitle": "Mir | Mир",
-        "trackUrl": "https://soundcloud.com/theprojectdee/mir",
-        "trackThumb": "https://i1.sndcdn.com/artworks-40TOhJBBJOCMG456-BdLMAw-t500x500.jpg",
-        "date": "2026-12-06"
-    },
-    {
-        "id": 238,
         "author": "LEKS BEATS",
         "username": "LEKS BEATS",
         "avatar": "https://i1.sndcdn.com/avatars-9iNm0eBCvVFXxrGs-mYI59Q-large.jpg",
-        "comment": "Very good one ! Vocals are amazing and the beat is very nice 👌",
+        "comment": "Oooh that is dope ! That bass is sick !!",
+        "trackTitle": "Mir | Mир",
+        "trackUrl": "https://soundcloud.com/theprojectdee/mir",
+        "trackThumb": "https://i1.sndcdn.com/artworks-40TOhJBBJOCMG456-BdLMAw-t500x500.jpg",
+        "date": "2026-12-07"
+    },
+    {
+        "id": 238,
+        "author": "Cesar Rodriguez",
+        "username": "Cesar Rodriguez",
+        "avatar": "https://i1.sndcdn.com/avatars-ubwFk9sUTsLlE5X6-IDBx9Q-large.jpg",
+        "comment": "i love it",
         "trackTitle": "The Jar of Anansi | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/anansijar",
         "trackThumb": "https://i1.sndcdn.com/artworks-9qisMRXFj0ILQthK-1K3M2g-t500x500.jpg",
@@ -2719,21 +2719,21 @@ const communityReviews = [
     },
     {
         "id": 248,
-        "author": "Klangtier",
-        "username": "Klangtier",
-        "avatar": "https://i1.sndcdn.com/avatars-weXDXCdsXM1qfMRw-lKExHg-large.jpg",
-        "comment": "Moog low end meets a real balalaika, and the glowing one on the cover sells the idea right away",
+        "author": "gd&tm",
+        "username": "gd&tm",
+        "avatar": "https://i1.sndcdn.com/avatars-000166627244-ma849j-large.jpg",
+        "comment": "Tune 👍",
         "trackTitle": "Mir | Mир",
         "trackUrl": "https://soundcloud.com/theprojectdee/mir",
         "trackThumb": "https://i1.sndcdn.com/artworks-40TOhJBBJOCMG456-BdLMAw-t500x500.jpg",
-        "date": "2026-12-05"
+        "date": "2026-12-07"
     },
     {
         "id": 249,
-        "author": "Mimsoulrecords",
-        "username": "Mimsoulrecords",
-        "avatar": "https://i1.sndcdn.com/avatars-tiTK03DXlf9tOPw4-FA7bBQ-large.jpg",
-        "comment": "Warm tribal percussion over a rolling afro groove. Really enjoyed the energy.",
+        "author": "LEKS BEATS",
+        "username": "LEKS BEATS",
+        "avatar": "https://i1.sndcdn.com/avatars-9iNm0eBCvVFXxrGs-mYI59Q-large.jpg",
+        "comment": "Very good one ! Vocals are amazing and the beat is very nice 👌",
         "trackTitle": "The Jar of Anansi | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/anansijar",
         "trackThumb": "https://i1.sndcdn.com/artworks-9qisMRXFj0ILQthK-1K3M2g-t500x500.jpg",
@@ -2840,21 +2840,21 @@ const communityReviews = [
     },
     {
         "id": 259,
-        "author": "AKA Mudlark ^",
-        "username": "AKA Mudlark ^",
-        "avatar": "https://i1.sndcdn.com/avatars-EMS2dg42vlOz2TVU-dSC55A-large.jpg",
-        "comment": "cool",
+        "author": "KRT Production",
+        "username": "BBAM",
+        "avatar": "https://i1.sndcdn.com/avatars-xgtFE1mQaya1UYVy-YInE5g-large.jpg",
+        "comment": "all the feels 🙌",
         "trackTitle": "Mir | Mир",
         "trackUrl": "https://soundcloud.com/theprojectdee/mir",
         "trackThumb": "https://i1.sndcdn.com/artworks-40TOhJBBJOCMG456-BdLMAw-t500x500.jpg",
-        "date": "2026-12-05"
+        "date": "2026-12-07"
     },
     {
         "id": 260,
-        "author": "Roman Zegbaum",
-        "username": "ElektRoman The Biomind",
-        "avatar": "https://i1.sndcdn.com/avatars-atk0GTkARMhOH1aK-LCWv2Q-large.jpg",
-        "comment": "This track is a really nice summer song.",
+        "author": "Mimsoulrecords",
+        "username": "Mimsoulrecords",
+        "avatar": "https://i1.sndcdn.com/avatars-tiTK03DXlf9tOPw4-FA7bBQ-large.jpg",
+        "comment": "Warm tribal percussion over a rolling afro groove. Really enjoyed the energy.",
         "trackTitle": "The Jar of Anansi | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/anansijar",
         "trackThumb": "https://i1.sndcdn.com/artworks-9qisMRXFj0ILQthK-1K3M2g-t500x500.jpg",
@@ -2961,21 +2961,21 @@ const communityReviews = [
     },
     {
         "id": 270,
-        "author": "Cocoa Spoon",
-        "username": "Cocoa Spoon",
-        "avatar": "https://i1.sndcdn.com/avatars-qYCcEBHsz5UIavyh-7xsNsQ-large.jpg",
-        "comment": "put it on while the storm passed outside",
+        "author": "Arthur deBerardinis",
+        "username": "Sweetest Taboo",
+        "avatar": "https://i1.sndcdn.com/avatars-y5W0hRulWKHk1Hny-z97BUg-large.jpg",
+        "comment": "Solid work you did here",
         "trackTitle": "Mir | Mир",
         "trackUrl": "https://soundcloud.com/theprojectdee/mir",
         "trackThumb": "https://i1.sndcdn.com/artworks-40TOhJBBJOCMG456-BdLMAw-t500x500.jpg",
-        "date": "2026-12-05"
+        "date": "2026-12-07"
     },
     {
         "id": 271,
-        "author": "Utopian Digit",
-        "username": "Utopian Digit",
-        "avatar": "https://i1.sndcdn.com/avatars-L0iavOUyH6jSZXaJ-OzgPhQ-large.jpg",
-        "comment": "Beautiful stuff, top track, great work 👊🏾",
+        "author": "Roman Zegbaum",
+        "username": "ElektRoman The Biomind",
+        "avatar": "https://i1.sndcdn.com/avatars-atk0GTkARMhOH1aK-LCWv2Q-large.jpg",
+        "comment": "This track is a really nice summer song.",
         "trackTitle": "The Jar of Anansi | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/anansijar",
         "trackThumb": "https://i1.sndcdn.com/artworks-9qisMRXFj0ILQthK-1K3M2g-t500x500.jpg",
@@ -3082,17 +3082,28 @@ const communityReviews = [
     },
     {
         "id": 281,
-        "author": "Khaos Creator",
-        "username": "Khaos Creator",
-        "avatar": "https://i1.sndcdn.com/avatars-QYriw83UO1MyzVFI-ECYPyQ-large.jpg",
-        "comment": "Actually really hot. Love the energy",
-        "trackTitle": "The Jar of Anansi | Project Dee",
-        "trackUrl": "https://soundcloud.com/theprojectdee/anansijar",
-        "trackThumb": "https://i1.sndcdn.com/artworks-9qisMRXFj0ILQthK-1K3M2g-t500x500.jpg",
-        "date": "2026-11-18"
+        "author": "Harmonia At Night",
+        "username": "Harmonia At Night",
+        "avatar": "https://i1.sndcdn.com/avatars-000140583453-338nvj-large.jpg",
+        "comment": "uplifting 💎",
+        "trackTitle": "Mir | Mир",
+        "trackUrl": "https://soundcloud.com/theprojectdee/mir",
+        "trackThumb": "https://i1.sndcdn.com/artworks-40TOhJBBJOCMG456-BdLMAw-t500x500.jpg",
+        "date": "2026-12-06"
     },
     {
         "id": 282,
+        "author": "Utopian Digit",
+        "username": "Utopian Digit",
+        "avatar": "https://i1.sndcdn.com/avatars-L0iavOUyH6jSZXaJ-OzgPhQ-large.jpg",
+        "comment": "Beautiful stuff, top track, great work 👊🏾",
+        "trackTitle": "The Jar of Anansi | Project Dee",
+        "trackUrl": "https://soundcloud.com/theprojectdee/anansijar",
+        "trackThumb": "https://i1.sndcdn.com/artworks-9qisMRXFj0ILQthK-1K3M2g-t500x500.jpg",
+        "date": "2026-11-19"
+    },
+    {
+        "id": 283,
         "author": "Mimsoulrecords",
         "username": "Mimsoulrecords",
         "avatar": "https://i1.sndcdn.com/avatars-tiTK03DXlf9tOPw4-FA7bBQ-large.jpg",
@@ -3103,7 +3114,7 @@ const communityReviews = [
         "date": "2026-11-12"
     },
     {
-        "id": 283,
+        "id": 284,
         "author": "Deep Progressive Future  House",
         "username": "PAS-RISKY",
         "avatar": "https://i1.sndcdn.com/avatars-V9FqSyln95OhccnB-UO9aKQ-large.jpg",
@@ -3114,7 +3125,7 @@ const communityReviews = [
         "date": "2026-11-07"
     },
     {
-        "id": 284,
+        "id": 285,
         "author": "Andrea D'Argenio",
         "username": "Andarnio dj",
         "avatar": "https://i1.sndcdn.com/avatars-gENqOW6fmu93y4vr-Tq215w-large.jpg",
@@ -3125,7 +3136,7 @@ const communityReviews = [
         "date": "2026-11-04"
     },
     {
-        "id": 285,
+        "id": 286,
         "author": "Adam Chambers",
         "username": "ADVM BOMB",
         "avatar": "https://i1.sndcdn.com/avatars-4YGDzg1pnasWh58f-hzIvjg-large.jpg",
@@ -3136,7 +3147,7 @@ const communityReviews = [
         "date": "2026-10-15"
     },
     {
-        "id": 286,
+        "id": 287,
         "author": "K-Netik",
         "username": "K-Netik",
         "avatar": "https://i1.sndcdn.com/avatars-Aysrw1y7GHiwfkF8-XgGTyQ-large.jpg",
@@ -3147,7 +3158,7 @@ const communityReviews = [
         "date": "2026-09-27"
     },
     {
-        "id": 287,
+        "id": 288,
         "author": "Michael Meyer",
         "username": "DJ Mandala",
         "avatar": "https://i1.sndcdn.com/avatars-t8eFjyERzFXiqzvq-H8LwJA-large.jpg",
@@ -3158,7 +3169,7 @@ const communityReviews = [
         "date": "2026-09-09"
     },
     {
-        "id": 288,
+        "id": 289,
         "author": "Sergio Guarneri",
         "username": "Sergio Guarneri",
         "avatar": "https://i1.sndcdn.com/avatars-figE8AR2MjoMwAbj-PH6ihA-large.jpg",
@@ -3169,7 +3180,7 @@ const communityReviews = [
         "date": "2026-08-27"
     },
     {
-        "id": 289,
+        "id": 290,
         "author": "DJ Rituala",
         "username": "DJ Rituala (Progressive Techno Girl)",
         "avatar": "https://i1.sndcdn.com/avatars-fQgSyzjjOMQ1lW3O-k66RNQ-large.jpg",
@@ -3180,7 +3191,7 @@ const communityReviews = [
         "date": "2026-08-11"
     },
     {
-        "id": 290,
+        "id": 291,
         "author": "Harvey Twyman",
         "username": "Harvey Twyman",
         "avatar": "https://i1.sndcdn.com/avatars-fdQzp5QWkygKbykZ-g6zb4w-large.jpg",
@@ -3191,18 +3202,29 @@ const communityReviews = [
         "date": "2026-08-13"
     },
     {
-        "id": 291,
-        "author": "Klangtier",
-        "username": "Klangtier",
-        "avatar": "https://i1.sndcdn.com/avatars-weXDXCdsXM1qfMRw-lKExHg-large.jpg",
-        "comment": "building a track around the Anansi jar from West African folklore is such a cool starting point",
+        "id": 292,
+        "author": "Sativadiva",
+        "username": "Sativadiva",
+        "avatar": "https://i1.sndcdn.com/avatars-43V1zyEkQzeATG3p-N1gktg-large.jpg",
+        "comment": "That sexy voice omg I need this",
+        "trackTitle": "Mir | Mир",
+        "trackUrl": "https://soundcloud.com/theprojectdee/mir",
+        "trackThumb": "https://i1.sndcdn.com/artworks-40TOhJBBJOCMG456-BdLMAw-t500x500.jpg",
+        "date": "2026-12-06"
+    },
+    {
+        "id": 293,
+        "author": "Khaos Creator",
+        "username": "Khaos Creator",
+        "avatar": "https://i1.sndcdn.com/avatars-QYriw83UO1MyzVFI-ECYPyQ-large.jpg",
+        "comment": "Actually really hot. Love the energy",
         "trackTitle": "The Jar of Anansi | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/anansijar",
         "trackThumb": "https://i1.sndcdn.com/artworks-9qisMRXFj0ILQthK-1K3M2g-t500x500.jpg",
         "date": "2026-11-18"
     },
     {
-        "id": 292,
+        "id": 294,
         "author": "Cocoa Spoon",
         "username": "Cocoa Spoon",
         "avatar": "https://i1.sndcdn.com/avatars-qYCcEBHsz5UIavyh-7xsNsQ-large.jpg",
@@ -3213,7 +3235,7 @@ const communityReviews = [
         "date": "2026-11-12"
     },
     {
-        "id": 293,
+        "id": 295,
         "author": "K N Z D 3 N",
         "username": "KNZD3N",
         "avatar": "https://i1.sndcdn.com/avatars-QMHtJQ3ap4NvOJJR-Wb0vzg-large.jpg",
@@ -3224,7 +3246,7 @@ const communityReviews = [
         "date": "2026-11-07"
     },
     {
-        "id": 294,
+        "id": 296,
         "author": "Gabriel  patric smyth",
         "username": "Gabriel Patric",
         "avatar": "https://i1.sndcdn.com/avatars-RmKgsfwlhmEGbOAQ-asNjMg-large.jpg",
@@ -3235,7 +3257,7 @@ const communityReviews = [
         "date": "2026-11-03"
     },
     {
-        "id": 295,
+        "id": 297,
         "author": "Twistedreload",
         "username": "Twistedreload",
         "avatar": "https://i1.sndcdn.com/avatars-NNmSQlbcs71RyWyK-bltFag-large.jpg",
@@ -3246,7 +3268,7 @@ const communityReviews = [
         "date": "2026-10-15"
     },
     {
-        "id": 296,
+        "id": 298,
         "author": "guittim",
         "username": "guittim",
         "avatar": "https://i1.sndcdn.com/avatars-PVTR5wN5IYVyXzEY-rjTe2g-large.jpg",
@@ -3257,7 +3279,7 @@ const communityReviews = [
         "date": "2026-09-27"
     },
     {
-        "id": 297,
+        "id": 299,
         "author": "Jah-Femi Telewa",
         "username": "The Monstera Music Group by Jah-Femi Telewa",
         "avatar": "https://i1.sndcdn.com/avatars-kcyvlX2mH9hj07uH-QOSBIQ-large.jpg",
@@ -3268,7 +3290,7 @@ const communityReviews = [
         "date": "2026-09-09"
     },
     {
-        "id": 298,
+        "id": 300,
         "author": "AGGRO",
         "username": "AGGRO",
         "avatar": "https://i1.sndcdn.com/avatars-fCqAr0GjsRwbeTpH-zYujKw-large.jpg",
@@ -3279,7 +3301,7 @@ const communityReviews = [
         "date": "2026-08-27"
     },
     {
-        "id": 299,
+        "id": 301,
         "author": "Sativadiva",
         "username": "Sativadiva",
         "avatar": "https://i1.sndcdn.com/avatars-43V1zyEkQzeATG3p-N1gktg-large.jpg",
@@ -3290,7 +3312,7 @@ const communityReviews = [
         "date": "2026-08-11"
     },
     {
-        "id": 300,
+        "id": 302,
         "author": "Fabrice Monnot",
         "username": "ManBruce",
         "avatar": "https://i1.sndcdn.com/avatars-yjzyoaqgvR0zC3Cr-QEHyhw-large.jpg",
