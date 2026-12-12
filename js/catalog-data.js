@@ -2,6 +2,15 @@
 const soundCloudCatalog = [
     {
         "id": null,
+        "title": "Twilight (December Bonus Track)",
+        "sc_url": "https://soundcloud.com/theprojectdee/twilight",
+        "yt_url": null,
+        "published": "2026-12-11",
+        "thumb": "https://raw.githubusercontent.com/prjdee/project-dee/main/assets/covers/sc-twilight.jpg",
+        "genre": "Electronic"
+    },
+    {
+        "id": null,
         "title": "Mir | Mир",
         "sc_url": "https://soundcloud.com/theprojectdee/mir",
         "yt_url": null,
@@ -169,15 +178,6 @@ const soundCloudCatalog = [
         "yt_url": null,
         "published": "2026-04-23",
         "thumb": "https://raw.githubusercontent.com/prjdee/project-dee/main/assets/covers/sc-cover-09.jpg",
-        "genre": "Electronic"
-    },
-    {
-        "id": null,
-        "title": "The Flow of Time",
-        "sc_url": "https://soundcloud.com/theprojectdee/theflow",
-        "yt_url": null,
-        "published": "2026-04-15",
-        "thumb": "https://raw.githubusercontent.com/prjdee/project-dee/main/assets/covers/sc-theflow.jpg",
         "genre": "Electronic"
     }
 ];
