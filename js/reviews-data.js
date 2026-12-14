@@ -2,14 +2,14 @@
 const communityReviews = [
     {
         "id": 1,
-        "author": "Deep Progressive Future  House",
-        "username": "PAS-RISKY",
-        "avatar": "https://i1.sndcdn.com/avatars-V9FqSyln95OhccnB-UO9aKQ-large.jpg",
-        "comment": "Well done hell yeah guys !! good one!! cheers",
+        "author": "Resazat Ay",
+        "username": "Resazat",
+        "avatar": "https://i1.sndcdn.com/avatars-fiJ6W3WXEqL2jPsO-ucYcCA-large.jpg",
+        "comment": "more pls",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
-        "date": "2026-12-13"
+        "date": "2026-12-14"
     },
     {
         "id": 2,
@@ -90,14 +90,14 @@ const communityReviews = [
     },
     {
         "id": 9,
-        "author": "alessandro guido",
-        "username": "Gamandello",
-        "avatar": "https://i1.sndcdn.com/avatars-XSu6fEOayTBoz1MQ-cnAcsg-large.jpg",
-        "comment": "This composition sounds epic and big well done",
+        "author": "AmigaGod",
+        "username": "AmigaGod",
+        "avatar": "https://i1.sndcdn.com/avatars-mIMKuKF0bN2NTdDi-eCyPPg-large.jpg",
+        "comment": "addictive",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-12-08"
+        "date": "2026-12-14"
     },
     {
         "id": 10,
@@ -244,14 +244,14 @@ const communityReviews = [
     },
     {
         "id": 23,
-        "author": "Aka Natty Rebel (Selecta) *  KSB-PROJECT  *",
-        "username": "KillaSoundBoy",
-        "avatar": "https://i1.sndcdn.com/avatars-r9LfyTzwVzz43ifF-iJo7tQ-large.jpg",
-        "comment": "epic energy",
+        "author": "DJ Hypnotic",
+        "username": "DJ Hypnotic",
+        "avatar": "https://i1.sndcdn.com/avatars-oEQ10QciFCeyyz2S-aHyQyA-large.jpg",
+        "comment": "The instrumentation on this is next level!",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
-        "date": "2026-12-13"
+        "date": "2026-12-14"
     },
     {
         "id": 24,
@@ -332,10 +332,10 @@ const communityReviews = [
     },
     {
         "id": 31,
-        "author": "Resazat Ay",
-        "username": "Resazat",
-        "avatar": "https://i1.sndcdn.com/avatars-fiJ6W3WXEqL2jPsO-ucYcCA-large.jpg",
-        "comment": "just WOW",
+        "author": "alessandro guido",
+        "username": "Gamandello",
+        "avatar": "https://i1.sndcdn.com/avatars-XSu6fEOayTBoz1MQ-cnAcsg-large.jpg",
+        "comment": "This composition sounds epic and big well done",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
@@ -464,14 +464,14 @@ const communityReviews = [
     },
     {
         "id": 43,
-        "author": "Frank Visosky",
-        "username": "Frank Zozky",
-        "avatar": "https://i1.sndcdn.com/avatars-Agni3c6GuJMSLrvl-RBNlfg-large.jpg",
-        "comment": "10/10 🙌",
+        "author": "Rig Diver",
+        "username": "RigDiver",
+        "avatar": "https://i1.sndcdn.com/avatars-COaJF9XdkgQrbkYX-0VFpWg-large.jpg",
+        "comment": "damn",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
-        "date": "2026-12-12"
+        "date": "2026-12-14"
     },
     {
         "id": 44,
@@ -552,14 +552,14 @@ const communityReviews = [
     },
     {
         "id": 51,
-        "author": "Zeph Daniel",
-        "username": "Existence Z.E.D.",
-        "avatar": "https://i1.sndcdn.com/avatars-IPflKDxg6ZgcfBUJ-NJt23Q-large.jpg",
-        "comment": "hahahahahah, yeah, if I don't put this in my Great for Cinema playlist I'm out of the freakin loop!  Love it.  Violins are perfect.",
+        "author": "Resazat Ay",
+        "username": "Resazat",
+        "avatar": "https://i1.sndcdn.com/avatars-fiJ6W3WXEqL2jPsO-ucYcCA-large.jpg",
+        "comment": "just WOW",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-12-07"
+        "date": "2026-12-08"
     },
     {
         "id": 52,
@@ -684,14 +684,14 @@ const communityReviews = [
     },
     {
         "id": 63,
-        "author": "Oleg Brnic",
-        "username": "Ogi feel the Beat",
-        "avatar": "https://i1.sndcdn.com/avatars-vPmpRc7qi6eBnfZ9-ROAA4g-large.jpg",
-        "comment": "good electronica, love the basses and solo",
+        "author": "LEKS BEATS",
+        "username": "LEKS BEATS",
+        "avatar": "https://i1.sndcdn.com/avatars-9iNm0eBCvVFXxrGs-mYI59Q-large.jpg",
+        "comment": "That is pretty cool !!! Sounds dope 🖤",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
-        "date": "2026-12-12"
+        "date": "2026-12-14"
     },
     {
         "id": 64,
@@ -772,10 +772,10 @@ const communityReviews = [
     },
     {
         "id": 71,
-        "author": "RB",
-        "username": "RB",
-        "avatar": "https://i1.sndcdn.com/avatars-XAJ6AQQWaKgoDx2n-WZRKZQ-large.jpg",
-        "comment": "yooooo",
+        "author": "Zeph Daniel",
+        "username": "Existence Z.E.D.",
+        "avatar": "https://i1.sndcdn.com/avatars-KAABLUKEha1N8bdh-uQNV9w-large.jpg",
+        "comment": "hahahahahah, yeah, if I don't put this in my Great for Cinema playlist I'm out of the freakin loop!  Love it.  Violins are perfect.",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
@@ -904,14 +904,14 @@ const communityReviews = [
     },
     {
         "id": 83,
-        "author": "Music that tells stories, and brings emotions",
-        "username": "Piamime",
-        "avatar": "https://i1.sndcdn.com/avatars-ynIymyHSprMMcwTh-xL3cPw-large.jpg",
-        "comment": "mad tune 🔥",
+        "author": "YungPr1nce",
+        "username": "YungPr1nce",
+        "avatar": "https://i1.sndcdn.com/avatars-N3dDlhXI8HtdMV8x-1qoDng-large.jpg",
+        "comment": "This tough girl keep it up🙌🏿",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
-        "date": "2026-12-12"
+        "date": "2026-12-13"
     },
     {
         "id": 84,
@@ -992,14 +992,14 @@ const communityReviews = [
     },
     {
         "id": 91,
-        "author": "Kakarottomax",
-        "username": "Kakarottomax",
-        "avatar": "https://i1.sndcdn.com/avatars-M2kfvS4HNTMvwi58-W3TYaw-large.jpg",
-        "comment": "Nice sounds, awesome work, keep going mate 👍🏻",
+        "author": "RB",
+        "username": "RB",
+        "avatar": "https://i1.sndcdn.com/avatars-XAJ6AQQWaKgoDx2n-WZRKZQ-large.jpg",
+        "comment": "yooooo",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-11-28"
+        "date": "2026-12-07"
     },
     {
         "id": 92,
@@ -1113,14 +1113,14 @@ const communityReviews = [
     },
     {
         "id": 102,
-        "author": "Spider Jerusalem.exe",
-        "username": "Spider Jerusalem.exe",
-        "avatar": "https://i1.sndcdn.com/avatars-3AX5G5lt8gqWfDlz-aN5CNw-large.jpg",
-        "comment": "addictive 👍",
+        "author": "Roman Zegbaum",
+        "username": "ElektRoman The Biomind",
+        "avatar": "https://i1.sndcdn.com/avatars-atk0GTkARMhOH1aK-LCWv2Q-large.jpg",
+        "comment": "This is a very sophisitvated electronic rock song!",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
-        "date": "2026-12-12"
+        "date": "2026-12-13"
     },
     {
         "id": 103,
@@ -1201,10 +1201,10 @@ const communityReviews = [
     },
     {
         "id": 110,
-        "author": "Drellic",
-        "username": "Drellic",
-        "avatar": "https://i1.sndcdn.com/avatars-sgyc7ToluGRi4KNw-OyI03w-large.jpg",
-        "comment": "Epic tune!!! I like this!!! Great job guys!!",
+        "author": "Kakarottomax",
+        "username": "Kakarottomax",
+        "avatar": "https://i1.sndcdn.com/avatars-M2kfvS4HNTMvwi58-W3TYaw-large.jpg",
+        "comment": "Nice sounds, awesome work, keep going mate 👍🏻",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
@@ -1322,14 +1322,14 @@ const communityReviews = [
     },
     {
         "id": 121,
-        "author": "Kakarottomax",
-        "username": "Kakarottomax",
-        "avatar": "https://i1.sndcdn.com/avatars-M2kfvS4HNTMvwi58-W3TYaw-large.jpg",
-        "comment": "Good",
+        "author": "狸囃子/TANUKI BAYASHI",
+        "username": "狸囃子/TANUKI BAYASHI",
+        "avatar": "https://i1.sndcdn.com/avatars-xGCCZmDwzuNdG8lk-lqAAMQ-large.jpg",
+        "comment": "impressive vocal and strings work.",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
-        "date": "2026-12-12"
+        "date": "2026-12-13"
     },
     {
         "id": 122,
@@ -1410,10 +1410,10 @@ const communityReviews = [
     },
     {
         "id": 129,
-        "author": "Arthur deBerardinis",
-        "username": "Sweetest Taboo",
-        "avatar": "https://i1.sndcdn.com/avatars-y5W0hRulWKHk1Hny-z97BUg-large.jpg",
-        "comment": "This one is proper epic",
+        "author": "Drellic",
+        "username": "Drellic",
+        "avatar": "https://i1.sndcdn.com/avatars-sgyc7ToluGRi4KNw-OyI03w-large.jpg",
+        "comment": "Epic tune!!! I like this!!! Great job guys!!",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
@@ -1531,14 +1531,14 @@ const communityReviews = [
     },
     {
         "id": 140,
-        "author": "Jonas Bergström",
-        "username": "GeezyorK",
-        "avatar": "https://i1.sndcdn.com/avatars-hiI74ZKD2pRoNRQL-eU1CnA-large.jpg",
-        "comment": "This is mastodon massive sounding music",
+        "author": "Deep Progressive Future  House",
+        "username": "PAS-RISKY",
+        "avatar": "https://i1.sndcdn.com/avatars-V9FqSyln95OhccnB-UO9aKQ-large.jpg",
+        "comment": "Well done hell yeah guys !! good one!! cheers",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
-        "date": "2026-12-12"
+        "date": "2026-12-13"
     },
     {
         "id": 141,
@@ -1619,10 +1619,10 @@ const communityReviews = [
     },
     {
         "id": 148,
-        "author": "Julian",
-        "username": "JRistheILLest",
-        "avatar": "https://i1.sndcdn.com/avatars-OFhAaWKu0xwgQ9ub-VPzsJA-large.jpg",
-        "comment": "Def a new type of sound!",
+        "author": "Arthur deBerardinis",
+        "username": "Sweetest Taboo",
+        "avatar": "https://i1.sndcdn.com/avatars-y5W0hRulWKHk1Hny-z97BUg-large.jpg",
+        "comment": "This one is proper epic",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
@@ -1729,14 +1729,14 @@ const communityReviews = [
     },
     {
         "id": 158,
-        "author": "KRT Production",
-        "username": "NUR",
-        "avatar": "https://i1.sndcdn.com/avatars-Svzz22CMA0wyGVv1-z4sBPQ-large.jpg",
-        "comment": "proper vibes",
+        "author": "Aka Natty Rebel (Selecta) *  KSB-PROJECT  *",
+        "username": "KillaSoundBoy",
+        "avatar": "https://i1.sndcdn.com/avatars-r9LfyTzwVzz43ifF-iJo7tQ-large.jpg",
+        "comment": "epic energy",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
-        "date": "2026-12-12"
+        "date": "2026-12-13"
     },
     {
         "id": 159,
@@ -1817,14 +1817,14 @@ const communityReviews = [
     },
     {
         "id": 166,
-        "author": "Luovodifaberge",
-        "username": "Luovodifaberge",
-        "avatar": "https://i1.sndcdn.com/avatars-zyhlae8iPBwhabcu-63uPbw-large.jpg",
-        "comment": "figo!",
+        "author": "Julian",
+        "username": "JRistheILLest",
+        "avatar": "https://i1.sndcdn.com/avatars-OFhAaWKu0xwgQ9ub-VPzsJA-large.jpg",
+        "comment": "Def a new type of sound!",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-10-15"
+        "date": "2026-11-28"
     },
     {
         "id": 167,
@@ -1916,10 +1916,10 @@ const communityReviews = [
     },
     {
         "id": 175,
-        "author": "Technocracy Official",
-        "username": "Technocracy Official",
-        "avatar": "https://i1.sndcdn.com/avatars-CJV1fUvmZq0Iu5lR-aTdW1Q-large.jpg",
-        "comment": "excellent song and nice voice",
+        "author": "Frank Visosky",
+        "username": "Frank Zozky",
+        "avatar": "https://i1.sndcdn.com/avatars-Agni3c6GuJMSLrvl-RBNlfg-large.jpg",
+        "comment": "10/10 🙌",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
@@ -2004,14 +2004,14 @@ const communityReviews = [
     },
     {
         "id": 183,
-        "author": "Jonas Bergström",
-        "username": "GeezyorK",
-        "avatar": "https://i1.sndcdn.com/avatars-hiI74ZKD2pRoNRQL-eU1CnA-large.jpg",
-        "comment": "Massive sounding production here. Mighty",
+        "author": "Luovodifaberge",
+        "username": "Luovodifaberge",
+        "avatar": "https://i1.sndcdn.com/avatars-zyhlae8iPBwhabcu-63uPbw-large.jpg",
+        "comment": "figo!",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-10-11"
+        "date": "2026-10-15"
     },
     {
         "id": 184,
@@ -2103,10 +2103,10 @@ const communityReviews = [
     },
     {
         "id": 192,
-        "author": "Khaos Creator",
-        "username": "Khaos Creator",
-        "avatar": "https://i1.sndcdn.com/avatars-QYriw83UO1MyzVFI-ECYPyQ-large.jpg",
-        "comment": "Quality",
+        "author": "Oleg Brnic",
+        "username": "Ogi feel the Beat",
+        "avatar": "https://i1.sndcdn.com/avatars-vPmpRc7qi6eBnfZ9-ROAA4g-large.jpg",
+        "comment": "good electronica, love the basses and solo",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
@@ -2191,10 +2191,10 @@ const communityReviews = [
     },
     {
         "id": 200,
-        "author": "Music that tells stories, and brings emotions",
-        "username": "Piamime",
-        "avatar": "https://i1.sndcdn.com/avatars-ynIymyHSprMMcwTh-xL3cPw-large.jpg",
-        "comment": "dis hard 🔉",
+        "author": "Jonas Bergström",
+        "username": "GeezyorK",
+        "avatar": "https://i1.sndcdn.com/avatars-hiI74ZKD2pRoNRQL-eU1CnA-large.jpg",
+        "comment": "Massive sounding production here. Mighty",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
@@ -2290,10 +2290,10 @@ const communityReviews = [
     },
     {
         "id": 209,
-        "author": "Arthur deBerardinis",
-        "username": "Sweetest Taboo",
-        "avatar": "https://i1.sndcdn.com/avatars-y5W0hRulWKHk1Hny-z97BUg-large.jpg",
-        "comment": "Solid work here brother, good job",
+        "author": "Music that tells stories, and brings emotions",
+        "username": "Piamime",
+        "avatar": "https://i1.sndcdn.com/avatars-ynIymyHSprMMcwTh-xL3cPw-large.jpg",
+        "comment": "mad tune 🔥",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
@@ -2378,10 +2378,10 @@ const communityReviews = [
     },
     {
         "id": 217,
-        "author": "Tom",
-        "username": "dalaitom",
-        "avatar": "https://i1.sndcdn.com/avatars-O5ygjaJLCkNBoxoZ-zKdSeg-large.jpg",
-        "comment": "cool",
+        "author": "Music that tells stories, and brings emotions",
+        "username": "Piamime",
+        "avatar": "https://i1.sndcdn.com/avatars-ynIymyHSprMMcwTh-xL3cPw-large.jpg",
+        "comment": "dis hard 🔉",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
@@ -2455,14 +2455,14 @@ const communityReviews = [
     },
     {
         "id": 224,
-        "author": "Armijo Productions",
-        "username": "Armijo Productions",
-        "avatar": "https://i1.sndcdn.com/avatars-pGI8vD0WX8GNdsG3-DL1WJg-large.jpg",
-        "comment": "fire ✨",
+        "author": "Spider Jerusalem.exe",
+        "username": "Spider Jerusalem.exe",
+        "avatar": "https://i1.sndcdn.com/avatars-3AX5G5lt8gqWfDlz-aN5CNw-large.jpg",
+        "comment": "addictive 👍",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
-        "date": "2026-12-11"
+        "date": "2026-12-12"
     },
     {
         "id": 225,
@@ -2543,14 +2543,14 @@ const communityReviews = [
     },
     {
         "id": 232,
-        "author": "Feeras",
-        "username": "Feeras",
-        "avatar": "https://i1.sndcdn.com/avatars-FqGZqghu2h8z8Xfy-O8l5zA-large.jpg",
-        "comment": "Great energy on this one, the groove really pulls you in from the first bar!",
+        "author": "Tom",
+        "username": "dalaitom",
+        "avatar": "https://i1.sndcdn.com/avatars-O5ygjaJLCkNBoxoZ-zKdSeg-large.jpg",
+        "comment": "cool",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-10-10"
+        "date": "2026-10-11"
     },
     {
         "id": 233,
@@ -2609,14 +2609,14 @@ const communityReviews = [
     },
     {
         "id": 238,
-        "author": "Franco Toscano",
-        "username": "Franco_Toscano",
-        "avatar": "https://i1.sndcdn.com/avatars-5wEzseEgEdWzKc2U-gGgXWA-large.jpg",
-        "comment": "tidy",
+        "author": "Kakarottomax",
+        "username": "Kakarottomax",
+        "avatar": "https://i1.sndcdn.com/avatars-M2kfvS4HNTMvwi58-W3TYaw-large.jpg",
+        "comment": "Good",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
-        "date": "2026-12-11"
+        "date": "2026-12-12"
     },
     {
         "id": 239,
@@ -2686,14 +2686,14 @@ const communityReviews = [
     },
     {
         "id": 245,
-        "author": "Tannova",
-        "username": "Tannova",
-        "avatar": "https://i1.sndcdn.com/avatars-FqOzJjgVNRqQF7s0-zOLqOA-large.jpg",
-        "comment": "nice work man great tune wow love it",
+        "author": "Feeras",
+        "username": "Feeras",
+        "avatar": "https://i1.sndcdn.com/avatars-FqGZqghu2h8z8Xfy-O8l5zA-large.jpg",
+        "comment": "Great energy on this one, the groove really pulls you in from the first bar!",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-10-01"
+        "date": "2026-10-10"
     },
     {
         "id": 246,
@@ -2752,14 +2752,14 @@ const communityReviews = [
     },
     {
         "id": 251,
-        "author": "D3void 3D33",
-        "username": "D3void 3D33",
-        "avatar": "https://i1.sndcdn.com/avatars-rZ5JRrI5YdP0ZKey-nCFPzA-large.jpg",
-        "comment": "very cool cut with a sounds of orchestras, goth, metal and electronica",
+        "author": "Jonas Bergström",
+        "username": "GeezyorK",
+        "avatar": "https://i1.sndcdn.com/avatars-hiI74ZKD2pRoNRQL-eU1CnA-large.jpg",
+        "comment": "This is mastodon massive sounding music",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
-        "date": "2026-12-11"
+        "date": "2026-12-12"
     },
     {
         "id": 252,
@@ -2829,14 +2829,14 @@ const communityReviews = [
     },
     {
         "id": 258,
-        "author": "R I C H B I T O M U S I C",
-        "username": "M U S I C",
-        "avatar": "https://i1.sndcdn.com/avatars-vGNLc4A6rr6DiKuO-vSujiw-large.jpg",
-        "comment": "Superb",
+        "author": "Tannova",
+        "username": "Tannova",
+        "avatar": "https://i1.sndcdn.com/avatars-FqOzJjgVNRqQF7s0-zOLqOA-large.jpg",
+        "comment": "nice work man great tune wow love it",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-09-29"
+        "date": "2026-10-01"
     },
     {
         "id": 259,
@@ -2884,6 +2884,17 @@ const communityReviews = [
     },
     {
         "id": 263,
+        "author": "KRT Production",
+        "username": "NUR",
+        "avatar": "https://i1.sndcdn.com/avatars-Svzz22CMA0wyGVv1-z4sBPQ-large.jpg",
+        "comment": "proper vibes",
+        "trackTitle": "Twilight (December Bonus Track)",
+        "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
+        "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
+        "date": "2026-12-12"
+    },
+    {
+        "id": 264,
         "author": "gd&tm",
         "username": "gd&tm",
         "avatar": "https://i1.sndcdn.com/avatars-000166627244-ma849j-large.jpg",
@@ -2894,7 +2905,7 @@ const communityReviews = [
         "date": "2026-12-07"
     },
     {
-        "id": 264,
+        "id": 265,
         "author": "LEKS BEATS",
         "username": "LEKS BEATS",
         "avatar": "https://i1.sndcdn.com/avatars-9iNm0eBCvVFXxrGs-mYI59Q-large.jpg",
@@ -2905,7 +2916,7 @@ const communityReviews = [
         "date": "2026-11-19"
     },
     {
-        "id": 265,
+        "id": 266,
         "author": "Jerry Gildbrandsen",
         "username": "Techneck Labels",
         "avatar": "https://i1.sndcdn.com/avatars-Q0OwQzlLgN6wyygW-eoYAKA-large.jpg",
@@ -2916,7 +2927,7 @@ const communityReviews = [
         "date": "2026-11-12"
     },
     {
-        "id": 266,
+        "id": 267,
         "author": "Roman Zegbaum",
         "username": "ElektRoman The Biomind",
         "avatar": "https://i1.sndcdn.com/avatars-atk0GTkARMhOH1aK-LCWv2Q-large.jpg",
@@ -2927,7 +2938,7 @@ const communityReviews = [
         "date": "2026-11-08"
     },
     {
-        "id": 267,
+        "id": 268,
         "author": "Vorales",
         "username": "VORALES",
         "avatar": "https://i1.sndcdn.com/avatars-FYW6lXbRmiMWiMEI-r8vYPg-large.jpg",
@@ -2938,7 +2949,7 @@ const communityReviews = [
         "date": "2026-11-05"
     },
     {
-        "id": 268,
+        "id": 269,
         "author": "Armijo Productions",
         "username": "Armijo Productions",
         "avatar": "https://i1.sndcdn.com/avatars-pGI8vD0WX8GNdsG3-DL1WJg-large.jpg",
@@ -2949,18 +2960,18 @@ const communityReviews = [
         "date": "2026-10-16"
     },
     {
-        "id": 269,
-        "author": "Rbh1",
-        "username": "HXsoundZ™",
-        "avatar": "https://i1.sndcdn.com/avatars-ajiJEUyyTVjgsZj1-o1zMvw-large.jpg",
-        "comment": "Heat 😎",
+        "id": 270,
+        "author": "R I C H B I T O M U S I C",
+        "username": "M U S I C",
+        "avatar": "https://i1.sndcdn.com/avatars-vGNLc4A6rr6DiKuO-vSujiw-large.jpg",
+        "comment": "Superb",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-09-28"
+        "date": "2026-09-29"
     },
     {
-        "id": 270,
+        "id": 271,
         "author": "Cade Ackermann",
         "username": "Raebay",
         "avatar": "https://i1.sndcdn.com/avatars-aFJGd3teFTwhcyiM-DvVQ7A-large.jpg",
@@ -2971,7 +2982,7 @@ const communityReviews = [
         "date": "2026-09-10"
     },
     {
-        "id": 271,
+        "id": 272,
         "author": "Twistedreload",
         "username": "Twistedreload",
         "avatar": "https://i1.sndcdn.com/avatars-NNmSQlbcs71RyWyK-bltFag-large.jpg",
@@ -2982,7 +2993,7 @@ const communityReviews = [
         "date": "2026-08-28"
     },
     {
-        "id": 272,
+        "id": 273,
         "author": "AKA Mudlark ^",
         "username": "AKA Mudlark ^",
         "avatar": "https://i1.sndcdn.com/avatars-EMS2dg42vlOz2TVU-dSC55A-large.jpg",
@@ -2993,7 +3004,7 @@ const communityReviews = [
         "date": "2026-08-17"
     },
     {
-        "id": 273,
+        "id": 274,
         "author": "Chris DIESEL BEATS © ® DIESEL MOTION RECORDS © ®",
         "username": "TheDieselman",
         "avatar": "https://i1.sndcdn.com/avatars-g3mrP9Ph0WklwyyV-qSj0tA-large.jpg",
@@ -3004,7 +3015,18 @@ const communityReviews = [
         "date": "2026-08-15"
     },
     {
-        "id": 274,
+        "id": 275,
+        "author": "Technocracy Official",
+        "username": "Technocracy Official",
+        "avatar": "https://i1.sndcdn.com/avatars-CJV1fUvmZq0Iu5lR-aTdW1Q-large.jpg",
+        "comment": "excellent song and nice voice",
+        "trackTitle": "Twilight (December Bonus Track)",
+        "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
+        "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
+        "date": "2026-12-12"
+    },
+    {
+        "id": 276,
         "author": "KRT Production",
         "username": "BBAM",
         "avatar": "https://i1.sndcdn.com/avatars-xgtFE1mQaya1UYVy-YInE5g-large.jpg",
@@ -3015,7 +3037,7 @@ const communityReviews = [
         "date": "2026-12-07"
     },
     {
-        "id": 275,
+        "id": 277,
         "author": "Mimsoulrecords",
         "username": "Mimsoulrecords",
         "avatar": "https://i1.sndcdn.com/avatars-tiTK03DXlf9tOPw4-FA7bBQ-large.jpg",
@@ -3026,7 +3048,7 @@ const communityReviews = [
         "date": "2026-11-19"
     },
     {
-        "id": 276,
+        "id": 278,
         "author": "Tannova",
         "username": "Tannova",
         "avatar": "https://i1.sndcdn.com/avatars-FqOzJjgVNRqQF7s0-zOLqOA-large.jpg",
@@ -3037,7 +3059,7 @@ const communityReviews = [
         "date": "2026-11-12"
     },
     {
-        "id": 277,
+        "id": 279,
         "author": "Arthur deBerardinis",
         "username": "Sweetest Taboo",
         "avatar": "https://i1.sndcdn.com/avatars-y5W0hRulWKHk1Hny-z97BUg-large.jpg",
@@ -3048,7 +3070,7 @@ const communityReviews = [
         "date": "2026-11-08"
     },
     {
-        "id": 278,
+        "id": 280,
         "author": "KRVLL1ST",
         "username": "KRVLL1ST",
         "avatar": "https://i1.sndcdn.com/avatars-QGDLuPAMOTOsTxlo-LRtLbA-large.jpg",
@@ -3059,7 +3081,7 @@ const communityReviews = [
         "date": "2026-11-05"
     },
     {
-        "id": 279,
+        "id": 281,
         "author": "Lilac Beats",
         "username": "Lilac Beats",
         "avatar": "https://i1.sndcdn.com/avatars-8PW338tWvBYSesCS-LDE5yg-large.jpg",
@@ -3070,18 +3092,18 @@ const communityReviews = [
         "date": "2026-10-16"
     },
     {
-        "id": 280,
-        "author": "EgoVerus",
-        "username": "EgoVerus",
-        "avatar": "https://i1.sndcdn.com/avatars-e4XfOwUjWqyfU3rJ-2TIQrA-large.jpg",
-        "comment": "An exceptionally original composition. An interesting blend of styles.",
+        "id": 282,
+        "author": "Rbh1",
+        "username": "HXsoundZ™",
+        "avatar": "https://i1.sndcdn.com/avatars-ajiJEUyyTVjgsZj1-o1zMvw-large.jpg",
+        "comment": "Heat 😎",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
-        "date": "2026-09-27"
+        "date": "2026-09-28"
     },
     {
-        "id": 281,
+        "id": 283,
         "author": "K N Z D 3 N",
         "username": "KNZD3N",
         "avatar": "https://i1.sndcdn.com/avatars-QMHtJQ3ap4NvOJJR-Wb0vzg-large.jpg",
@@ -3092,7 +3114,7 @@ const communityReviews = [
         "date": "2026-09-09"
     },
     {
-        "id": 282,
+        "id": 284,
         "author": "Zawley",
         "username": "Zawley",
         "avatar": "https://i1.sndcdn.com/avatars-4PaisTxd7L8DIyrL-6SCRzg-large.jpg",
@@ -3103,7 +3125,7 @@ const communityReviews = [
         "date": "2026-08-28"
     },
     {
-        "id": 283,
+        "id": 285,
         "author": "Johan F. Langhendries",
         "username": "Abstinent Dazzle Music Productions",
         "avatar": "https://i1.sndcdn.com/avatars-8qFTrEtj0Vb99Y7U-ynGSbQ-large.jpg",
@@ -3114,7 +3136,7 @@ const communityReviews = [
         "date": "2026-08-17"
     },
     {
-        "id": 284,
+        "id": 286,
         "author": "KRT Production",
         "username": "KRT Production",
         "avatar": "https://i1.sndcdn.com/avatars-SXbacvZ3UrAOoI1K-QHyyFQ-large.jpg",
@@ -3125,7 +3147,18 @@ const communityReviews = [
         "date": "2026-08-15"
     },
     {
-        "id": 285,
+        "id": 287,
+        "author": "Khaos Creator",
+        "username": "Khaos Creator",
+        "avatar": "https://i1.sndcdn.com/avatars-QYriw83UO1MyzVFI-ECYPyQ-large.jpg",
+        "comment": "Quality",
+        "trackTitle": "Twilight (December Bonus Track)",
+        "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
+        "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
+        "date": "2026-12-12"
+    },
+    {
+        "id": 288,
         "author": "Arthur deBerardinis",
         "username": "Sweetest Taboo",
         "avatar": "https://i1.sndcdn.com/avatars-y5W0hRulWKHk1Hny-z97BUg-large.jpg",
@@ -3136,7 +3169,7 @@ const communityReviews = [
         "date": "2026-12-07"
     },
     {
-        "id": 286,
+        "id": 289,
         "author": "Roman Zegbaum",
         "username": "ElektRoman The Biomind",
         "avatar": "https://i1.sndcdn.com/avatars-atk0GTkARMhOH1aK-LCWv2Q-large.jpg",
@@ -3147,7 +3180,7 @@ const communityReviews = [
         "date": "2026-11-19"
     },
     {
-        "id": 287,
+        "id": 290,
         "author": "Leigh Wylde",
         "username": "WyLeigh",
         "avatar": "https://i1.sndcdn.com/avatars-7k5hlXMbREYuhl9j-jwfMAA-large.jpg",
@@ -3158,7 +3191,7 @@ const communityReviews = [
         "date": "2026-11-12"
     },
     {
-        "id": 288,
+        "id": 291,
         "author": "Integrity Creativity",
         "username": "AFRICARE PRODUCTIONS",
         "avatar": "https://i1.sndcdn.com/avatars-zzSGrxsrE7ozM2Wz-7EzBcg-large.jpg",
@@ -3169,7 +3202,7 @@ const communityReviews = [
         "date": "2026-11-08"
     },
     {
-        "id": 289,
+        "id": 292,
         "author": "Resazat Ay",
         "username": "Resazat",
         "avatar": "https://i1.sndcdn.com/avatars-fiJ6W3WXEqL2jPsO-ucYcCA-large.jpg",
@@ -3180,7 +3213,7 @@ const communityReviews = [
         "date": "2026-11-04"
     },
     {
-        "id": 290,
+        "id": 293,
         "author": "FREE DOWNLOADS",
         "username": "Bunshin Records",
         "avatar": "https://i1.sndcdn.com/avatars-EdJGQJfh39mniFyH-lvL8nQ-large.jpg",
@@ -3191,18 +3224,18 @@ const communityReviews = [
         "date": "2026-10-15"
     },
     {
-        "id": 291,
-        "author": "ROSSCO",
-        "username": "ROSSCO",
-        "avatar": "https://i1.sndcdn.com/avatars-wxo4L3Yyx88d1ldh-QfCNnQ-large.jpg",
-        "comment": "certified heat",
+        "id": 294,
+        "author": "EgoVerus",
+        "username": "EgoVerus",
+        "avatar": "https://i1.sndcdn.com/avatars-e4XfOwUjWqyfU3rJ-2TIQrA-large.jpg",
+        "comment": "An exceptionally original composition. An interesting blend of styles.",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
         "date": "2026-09-27"
     },
     {
-        "id": 292,
+        "id": 295,
         "author": "guittim",
         "username": "guittim",
         "avatar": "https://i1.sndcdn.com/avatars-PVTR5wN5IYVyXzEY-rjTe2g-large.jpg",
@@ -3213,7 +3246,7 @@ const communityReviews = [
         "date": "2026-09-09"
     },
     {
-        "id": 293,
+        "id": 296,
         "author": "Michael Meyer",
         "username": "DJ Mandala",
         "avatar": "https://i1.sndcdn.com/avatars-t8eFjyERzFXiqzvq-H8LwJA-large.jpg",
@@ -3224,7 +3257,7 @@ const communityReviews = [
         "date": "2026-08-27"
     },
     {
-        "id": 294,
+        "id": 297,
         "author": "Chriss Chross",
         "username": "ChrissChross",
         "avatar": "https://i1.sndcdn.com/avatars-Jz8PsYhFqBfVBgIk-8qwPSw-large.jpg",
@@ -3235,7 +3268,7 @@ const communityReviews = [
         "date": "2026-08-14"
     },
     {
-        "id": 295,
+        "id": 298,
         "author": "2fast4u123 2fast4u123",
         "username": "Joelyy",
         "avatar": "https://i1.sndcdn.com/avatars-4Ps8ymF4IIVFqNVb-9k3yJQ-large.jpg",
@@ -3246,7 +3279,18 @@ const communityReviews = [
         "date": "2026-08-13"
     },
     {
-        "id": 296,
+        "id": 299,
+        "author": "Arthur deBerardinis",
+        "username": "Sweetest Taboo",
+        "avatar": "https://i1.sndcdn.com/avatars-y5W0hRulWKHk1Hny-z97BUg-large.jpg",
+        "comment": "Solid work here brother, good job",
+        "trackTitle": "Twilight (December Bonus Track)",
+        "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
+        "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
+        "date": "2026-12-12"
+    },
+    {
+        "id": 300,
         "author": "Harmonia At Night",
         "username": "Harmonia At Night",
         "avatar": "https://i1.sndcdn.com/avatars-000140583453-338nvj-large.jpg",
@@ -3257,7 +3301,7 @@ const communityReviews = [
         "date": "2026-12-06"
     },
     {
-        "id": 297,
+        "id": 301,
         "author": "Utopian Digit",
         "username": "Utopian Digit",
         "avatar": "https://i1.sndcdn.com/avatars-V03cKA4KprIPlGaO-GArMZA-large.jpg",
@@ -3268,7 +3312,7 @@ const communityReviews = [
         "date": "2026-11-19"
     },
     {
-        "id": 298,
+        "id": 302,
         "author": "Mimsoulrecords",
         "username": "Mimsoulrecords",
         "avatar": "https://i1.sndcdn.com/avatars-tiTK03DXlf9tOPw4-FA7bBQ-large.jpg",
@@ -3279,7 +3323,7 @@ const communityReviews = [
         "date": "2026-11-12"
     },
     {
-        "id": 299,
+        "id": 303,
         "author": "Deep Progressive Future  House",
         "username": "PAS-RISKY",
         "avatar": "https://i1.sndcdn.com/avatars-V9FqSyln95OhccnB-UO9aKQ-large.jpg",
@@ -3290,7 +3334,7 @@ const communityReviews = [
         "date": "2026-11-07"
     },
     {
-        "id": 300,
+        "id": 304,
         "author": "Andrea D'Argenio",
         "username": "Andarnio dj",
         "avatar": "https://i1.sndcdn.com/avatars-gENqOW6fmu93y4vr-Tq215w-large.jpg",
@@ -3301,7 +3345,7 @@ const communityReviews = [
         "date": "2026-11-04"
     },
     {
-        "id": 301,
+        "id": 305,
         "author": "Adam Chambers",
         "username": "ADVM BOMB",
         "avatar": "https://i1.sndcdn.com/avatars-4YGDzg1pnasWh58f-hzIvjg-large.jpg",
@@ -3312,18 +3356,18 @@ const communityReviews = [
         "date": "2026-10-15"
     },
     {
-        "id": 302,
-        "author": "K-Netik",
-        "username": "K-Netik",
-        "avatar": "https://i1.sndcdn.com/avatars-Aysrw1y7GHiwfkF8-XgGTyQ-large.jpg",
-        "comment": "full send",
+        "id": 306,
+        "author": "ROSSCO",
+        "username": "ROSSCO",
+        "avatar": "https://i1.sndcdn.com/avatars-wxo4L3Yyx88d1ldh-QfCNnQ-large.jpg",
+        "comment": "certified heat",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
         "date": "2026-09-27"
     },
     {
-        "id": 303,
+        "id": 307,
         "author": "Michael Meyer",
         "username": "DJ Mandala",
         "avatar": "https://i1.sndcdn.com/avatars-t8eFjyERzFXiqzvq-H8LwJA-large.jpg",
@@ -3334,7 +3378,7 @@ const communityReviews = [
         "date": "2026-09-09"
     },
     {
-        "id": 304,
+        "id": 308,
         "author": "Sergio Guarneri",
         "username": "Sergio Guarneri",
         "avatar": "https://i1.sndcdn.com/avatars-figE8AR2MjoMwAbj-PH6ihA-large.jpg",
@@ -3345,7 +3389,7 @@ const communityReviews = [
         "date": "2026-08-27"
     },
     {
-        "id": 305,
+        "id": 309,
         "author": "retro to the present",
         "username": "analogstoy",
         "avatar": "https://i1.sndcdn.com/avatars-wV4OXz7DMnpzfCzy-WpMCTg-large.jpg",
@@ -3356,7 +3400,7 @@ const communityReviews = [
         "date": "2026-08-14"
     },
     {
-        "id": 306,
+        "id": 310,
         "author": "Harvey Twyman",
         "username": "Harvey Twyman",
         "avatar": "https://i1.sndcdn.com/avatars-fdQzp5QWkygKbykZ-g6zb4w-large.jpg",
@@ -3367,7 +3411,18 @@ const communityReviews = [
         "date": "2026-08-13"
     },
     {
-        "id": 307,
+        "id": 311,
+        "author": "Armijo Productions",
+        "username": "Armijo Productions",
+        "avatar": "https://i1.sndcdn.com/avatars-pGI8vD0WX8GNdsG3-DL1WJg-large.jpg",
+        "comment": "fire ✨",
+        "trackTitle": "Twilight (December Bonus Track)",
+        "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
+        "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
+        "date": "2026-12-11"
+    },
+    {
+        "id": 312,
         "author": "Sativadiva",
         "username": "Sativadiva",
         "avatar": "https://i1.sndcdn.com/avatars-43V1zyEkQzeATG3p-N1gktg-large.jpg",
@@ -3378,7 +3433,7 @@ const communityReviews = [
         "date": "2026-12-06"
     },
     {
-        "id": 308,
+        "id": 313,
         "author": "Khaos Creator",
         "username": "Khaos Creator",
         "avatar": "https://i1.sndcdn.com/avatars-QYriw83UO1MyzVFI-ECYPyQ-large.jpg",
@@ -3389,7 +3444,7 @@ const communityReviews = [
         "date": "2026-11-18"
     },
     {
-        "id": 309,
+        "id": 314,
         "author": "Cocoa Spoon",
         "username": "Cocoa Spoon",
         "avatar": "https://i1.sndcdn.com/avatars-qYCcEBHsz5UIavyh-7xsNsQ-large.jpg",
@@ -3400,7 +3455,7 @@ const communityReviews = [
         "date": "2026-11-12"
     },
     {
-        "id": 310,
+        "id": 315,
         "author": "K N Z D 3 N",
         "username": "KNZD3N",
         "avatar": "https://i1.sndcdn.com/avatars-QMHtJQ3ap4NvOJJR-Wb0vzg-large.jpg",
@@ -3411,7 +3466,7 @@ const communityReviews = [
         "date": "2026-11-07"
     },
     {
-        "id": 311,
+        "id": 316,
         "author": "Gabriel  patric smyth",
         "username": "Gabriel Patric",
         "avatar": "https://i1.sndcdn.com/avatars-RmKgsfwlhmEGbOAQ-asNjMg-large.jpg",
@@ -3422,7 +3477,7 @@ const communityReviews = [
         "date": "2026-11-03"
     },
     {
-        "id": 312,
+        "id": 317,
         "author": "Twistedreload",
         "username": "Twistedreload",
         "avatar": "https://i1.sndcdn.com/avatars-NNmSQlbcs71RyWyK-bltFag-large.jpg",
@@ -3433,18 +3488,18 @@ const communityReviews = [
         "date": "2026-10-15"
     },
     {
-        "id": 313,
-        "author": "guittim",
-        "username": "guittim",
-        "avatar": "https://i1.sndcdn.com/avatars-PVTR5wN5IYVyXzEY-rjTe2g-large.jpg",
-        "comment": "chrystal clear produced and powerful track, great composition!",
+        "id": 318,
+        "author": "K-Netik",
+        "username": "K-Netik",
+        "avatar": "https://i1.sndcdn.com/avatars-Aysrw1y7GHiwfkF8-XgGTyQ-large.jpg",
+        "comment": "full send",
         "trackTitle": "Silentium Lux Obscura | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/luxobscura",
         "trackThumb": "https://i1.sndcdn.com/artworks-D4c3OlZM34IWQzLZ-ga8O9w-t500x500.jpg",
         "date": "2026-09-27"
     },
     {
-        "id": 314,
+        "id": 319,
         "author": "Jah-Femi Telewa",
         "username": "The Monstera Music Group by Jah-Femi Telewa",
         "avatar": "https://i1.sndcdn.com/avatars-kcyvlX2mH9hj07uH-QOSBIQ-large.jpg",
@@ -3455,7 +3510,7 @@ const communityReviews = [
         "date": "2026-09-09"
     },
     {
-        "id": 315,
+        "id": 320,
         "author": "AGGRO",
         "username": "AGGRO",
         "avatar": "https://i1.sndcdn.com/avatars-dznqvyvTQF8I0Ejw-V9VnDQ-large.jpg",
@@ -3466,7 +3521,7 @@ const communityReviews = [
         "date": "2026-08-27"
     },
     {
-        "id": 316,
+        "id": 321,
         "author": "Andrew Brower",
         "username": "LoNeWolF (Inc.)",
         "avatar": "https://i1.sndcdn.com/avatars-hPu8dsQMu1cheiVu-fHOeIw-large.jpg",
@@ -3477,7 +3532,7 @@ const communityReviews = [
         "date": "2026-08-14"
     },
     {
-        "id": 317,
+        "id": 322,
         "author": "Fabrice Monnot",
         "username": "ManBruce",
         "avatar": "https://i1.sndcdn.com/avatars-yjzyoaqgvR0zC3Cr-QEHyhw-large.jpg",
