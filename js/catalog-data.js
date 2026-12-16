@@ -29,15 +29,6 @@ const soundCloudCatalog = [
     },
     {
         "id": null,
-        "title": "The 5th Element (November Bonus Track)",
-        "sc_url": "https://soundcloud.com/theprojectdee/thefifth",
-        "yt_url": null,
-        "published": "2026-11-08",
-        "thumb": "https://raw.githubusercontent.com/prjdee/project-dee/main/assets/covers/sc-thefifth.jpg",
-        "genre": "Peak Techno"
-    },
-    {
-        "id": null,
         "title": "November Shift | Project Dee",
         "sc_url": "https://soundcloud.com/theprojectdee/novembershift",
         "yt_url": null,
@@ -178,6 +169,15 @@ const soundCloudCatalog = [
         "yt_url": null,
         "published": "2026-04-23",
         "thumb": "https://raw.githubusercontent.com/prjdee/project-dee/main/assets/covers/sc-cover-09.jpg",
+        "genre": "Electronic"
+    },
+    {
+        "id": null,
+        "title": "The Flow of Time",
+        "sc_url": "https://soundcloud.com/theprojectdee/theflow",
+        "yt_url": null,
+        "published": "2026-04-15",
+        "thumb": "https://raw.githubusercontent.com/prjdee/project-dee/main/assets/covers/sc-theflow.jpg",
         "genre": "Electronic"
     }
 ];
