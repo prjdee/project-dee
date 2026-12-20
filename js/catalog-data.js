@@ -184,6 +184,14 @@ const soundCloudCatalog = [
 
 const youtubeCatalog = [
     {
+        "id": "XObX9Sl8ag0",
+        "title": "",
+        "full_title": "",
+        "published": "2026-01-01",
+        "thumb": "https://img.youtube.com/vi/XObX9Sl8ag0/hqdefault.jpg",
+        "genre": "RELEASE"
+    },
+    {
         "id": "T7vcdfMLZMY",
         "title": "",
         "full_title": "",
@@ -333,14 +341,6 @@ const youtubeCatalog = [
         "full_title": "",
         "published": "2026-01-01",
         "thumb": "https://img.youtube.com/vi/YIBnVnTjnv8/hqdefault.jpg",
-        "genre": "RELEASE"
-    },
-    {
-        "id": "wf1xRyLs_Y4",
-        "title": "",
-        "full_title": "",
-        "published": "2026-01-01",
-        "thumb": "https://img.youtube.com/vi/wf1xRyLs_Y4/hqdefault.jpg",
         "genre": "RELEASE"
     }
 ];
