@@ -29,6 +29,15 @@ const soundCloudCatalog = [
     },
     {
         "id": null,
+        "title": "The 5th Element (November Bonus Track)",
+        "sc_url": "https://soundcloud.com/theprojectdee/thefifth",
+        "yt_url": null,
+        "published": "2026-11-08",
+        "thumb": "https://raw.githubusercontent.com/prjdee/project-dee/main/assets/covers/sc-thefifth.jpg",
+        "genre": "Peak Techno"
+    },
+    {
+        "id": null,
         "title": "November Shift | Project Dee",
         "sc_url": "https://soundcloud.com/theprojectdee/novembershift",
         "yt_url": null,
@@ -53,6 +62,15 @@ const soundCloudCatalog = [
         "published": "2026-10-06",
         "thumb": "https://raw.githubusercontent.com/prjdee/project-dee/main/assets/covers/sc-spooky.jpg",
         "genre": "Electronic"
+    },
+    {
+        "id": null,
+        "title": "Pure Pulse (October Bonus Track)",
+        "sc_url": "https://soundcloud.com/theprojectdee/purepulse",
+        "yt_url": null,
+        "published": "2026-10-08",
+        "thumb": "https://raw.githubusercontent.com/prjdee/project-dee/main/assets/covers/sc-purepulse.jpg",
+        "genre": "Peak Techno"
     },
     {
         "id": null,
@@ -118,6 +136,15 @@ const soundCloudCatalog = [
         "genre": "Electronic"
     },
     {
+        "id": "FVJ_vvxKILo",
+        "title": "The Grid (Summer Bonus Track)",
+        "sc_url": "https://soundcloud.com/theprojectdee/grid",
+        "yt_url": null,
+        "published": "2026-06-22",
+        "thumb": "https://raw.githubusercontent.com/prjdee/project-dee/main/assets/covers/sc-grid.jpg",
+        "genre": "Electronic"
+    },
+    {
         "id": "zmMbdhg6nn0",
         "title": "Come To Dubai (Original Mix)",
         "sc_url": "https://soundcloud.com/theprojectdee/dubai",
@@ -152,33 +179,6 @@ const soundCloudCatalog = [
         "published": "2026-05-05",
         "thumb": "https://raw.githubusercontent.com/prjdee/project-dee/main/assets/covers/sc-cover-07.jpg",
         "genre": "Deep House"
-    },
-    {
-        "id": "NiGySiGy6ik",
-        "title": "C60",
-        "sc_url": "https://soundcloud.com/theprojectdee/c60",
-        "yt_url": "https://www.youtube.com/watch?v=NiGySiGy6ik",
-        "published": "2026-04-30",
-        "thumb": "https://raw.githubusercontent.com/prjdee/project-dee/main/assets/covers/sc-cover-08.jpg",
-        "genre": "Pop"
-    },
-    {
-        "id": null,
-        "title": "The Weight of Light",
-        "sc_url": "https://soundcloud.com/theprojectdee/weightoflight",
-        "yt_url": null,
-        "published": "2026-04-23",
-        "thumb": "https://raw.githubusercontent.com/prjdee/project-dee/main/assets/covers/sc-cover-09.jpg",
-        "genre": "Electronic"
-    },
-    {
-        "id": null,
-        "title": "The Flow of Time",
-        "sc_url": "https://soundcloud.com/theprojectdee/theflow",
-        "yt_url": null,
-        "published": "2026-04-15",
-        "thumb": "https://raw.githubusercontent.com/prjdee/project-dee/main/assets/covers/sc-theflow.jpg",
-        "genre": "Electronic"
     }
 ];
 
