@@ -2,14 +2,14 @@
 const communityReviews = [
     {
         "id": 1,
-        "author": "Anam Vale",
-        "username": "Anam Vale",
-        "avatar": "https://i1.sndcdn.com/avatars-ZpLKteK2dM2aNnb7-unOoPA-large.jpg",
-        "comment": "enjoyable and matches the mood",
+        "author": "José Orozco",
+        "username": "ORKIDIAX",
+        "avatar": "https://i1.sndcdn.com/avatars-Z3Sv4eHUZzy4tzD2-44733A-large.jpg",
+        "comment": "buen track de electronica compadre",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
-        "date": "2026-12-20"
+        "date": "2026-12-21"
     },
     {
         "id": 2,
@@ -46,14 +46,14 @@ const communityReviews = [
     },
     {
         "id": 5,
-        "author": "Berny Racz",
-        "username": "Z CAR M",
-        "avatar": "https://i1.sndcdn.com/avatars-000161000276-tnmpcj-large.jpg",
-        "comment": "can’t stop listening ⚡",
+        "author": "Aka Natty Rebel (Selecta) *  KSB-PROJECT  *",
+        "username": "KillaSoundBoy",
+        "avatar": "https://i1.sndcdn.com/avatars-r9LfyTzwVzz43ifF-iJo7tQ-large.jpg",
+        "comment": "addictive ✨",
         "trackTitle": "November Shift | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/novembershift",
         "trackThumb": "https://i1.sndcdn.com/artworks-eqytlq0iXbn5miAH-2yKomA-t500x500.jpg",
-        "date": "2026-11-24"
+        "date": "2026-12-21"
     },
     {
         "id": 6,
@@ -255,10 +255,10 @@ const communityReviews = [
     },
     {
         "id": 24,
-        "author": "Amber Dial",
-        "username": "Amber Dial",
-        "avatar": "https://i1.sndcdn.com/avatars-Gyqltl2KmzKzXGpV-3E8zqQ-large.jpg",
-        "comment": "I like a tune that gets a grin out of me before I can even say why. This one does.",
+        "author": "Anam Vale",
+        "username": "Anam Vale",
+        "avatar": "https://i1.sndcdn.com/avatars-ZpLKteK2dM2aNnb7-unOoPA-large.jpg",
+        "comment": "enjoyable and matches the mood",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
@@ -299,14 +299,14 @@ const communityReviews = [
     },
     {
         "id": 28,
-        "author": "Uttam Ahedi",
-        "username": "Uttam Ahedi",
-        "avatar": "https://i1.sndcdn.com/avatars-RbZTUWy9oI3U9yWa-L0b0Zw-large.jpg",
-        "comment": "tidy",
+        "author": "TCK",
+        "username": "TheCusredKIDDD",
+        "avatar": "https://i1.sndcdn.com/avatars-izPHojd3zHDp47gg-5tMw6w-large.jpg",
+        "comment": "November Shift is amazing man",
         "trackTitle": "November Shift | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/novembershift",
         "trackThumb": "https://i1.sndcdn.com/artworks-eqytlq0iXbn5miAH-2yKomA-t500x500.jpg",
-        "date": "2026-11-23"
+        "date": "2026-12-21"
     },
     {
         "id": 29,
@@ -475,10 +475,10 @@ const communityReviews = [
     },
     {
         "id": 44,
-        "author": "Break - Drum and Bass",
-        "username": "Project : Mayhem",
-        "avatar": "https://i1.sndcdn.com/avatars-9yL1j3aTFPkFmLTX-xtPncg-large.jpg",
-        "comment": "music for didtorted mind we love it like that",
+        "author": "Amber Dial",
+        "username": "Amber Dial",
+        "avatar": "https://i1.sndcdn.com/avatars-Gyqltl2KmzKzXGpV-3E8zqQ-large.jpg",
+        "comment": "I like a tune that gets a grin out of me before I can even say why. This one does.",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
@@ -519,14 +519,14 @@ const communityReviews = [
     },
     {
         "id": 48,
-        "author": "Paul B",
-        "username": "PLrM",
-        "avatar": "https://i1.sndcdn.com/avatars-JXZ1DXwMozQr1SdR-jyjyUw-large.jpg",
-        "comment": "yes pls",
+        "author": "Berny Racz",
+        "username": "Z CAR M",
+        "avatar": "https://i1.sndcdn.com/avatars-000161000276-tnmpcj-large.jpg",
+        "comment": "can’t stop listening ⚡",
         "trackTitle": "November Shift | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/novembershift",
         "trackThumb": "https://i1.sndcdn.com/artworks-eqytlq0iXbn5miAH-2yKomA-t500x500.jpg",
-        "date": "2026-11-23"
+        "date": "2026-11-24"
     },
     {
         "id": 49,
@@ -695,10 +695,10 @@ const communityReviews = [
     },
     {
         "id": 64,
-        "author": "guittim",
-        "username": "guittim",
-        "avatar": "https://i1.sndcdn.com/avatars-PVTR5wN5IYVyXzEY-rjTe2g-large.jpg",
-        "comment": "creative and energetic work, really gret track!",
+        "author": "Break - Drum and Bass",
+        "username": "Project : Mayhem",
+        "avatar": "https://i1.sndcdn.com/avatars-9yL1j3aTFPkFmLTX-xtPncg-large.jpg",
+        "comment": "music for didtorted mind we love it like that",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
@@ -739,14 +739,14 @@ const communityReviews = [
     },
     {
         "id": 68,
-        "author": "Marcio Reis",
-        "username": "Reeis",
-        "avatar": "https://i1.sndcdn.com/avatars-mESAMtnB20DGKhO3-B4VEvw-large.jpg",
-        "comment": "Excelente os synths nessa track ! Coisa linda",
+        "author": "Uttam Ahedi",
+        "username": "Uttam Ahedi",
+        "avatar": "https://i1.sndcdn.com/avatars-RbZTUWy9oI3U9yWa-L0b0Zw-large.jpg",
+        "comment": "tidy",
         "trackTitle": "November Shift | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/novembershift",
         "trackThumb": "https://i1.sndcdn.com/artworks-eqytlq0iXbn5miAH-2yKomA-t500x500.jpg",
-        "date": "2026-11-19"
+        "date": "2026-11-23"
     },
     {
         "id": 69,
@@ -915,10 +915,10 @@ const communityReviews = [
     },
     {
         "id": 84,
-        "author": "Sommelier",
-        "username": "Sommelier",
-        "avatar": "https://i1.sndcdn.com/avatars-8S7aaQiBt70qk7qT-lfZ2XA-large.jpg",
-        "comment": "Nice execution well done like It",
+        "author": "guittim",
+        "username": "guittim",
+        "avatar": "https://i1.sndcdn.com/avatars-PVTR5wN5IYVyXzEY-rjTe2g-large.jpg",
+        "comment": "creative and energetic work, really gret track!",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
@@ -959,14 +959,14 @@ const communityReviews = [
     },
     {
         "id": 88,
-        "author": "Arshia Aali",
-        "username": "Vani$h",
-        "avatar": "https://i1.sndcdn.com/avatars-NdyInBShn0lBi4qh-ZvdB3w-large.jpg",
-        "comment": "Been searching for new sounds lately and this is exactly the kind of music I needed. Straight into my rotation.",
+        "author": "Paul B",
+        "username": "PLrM",
+        "avatar": "https://i1.sndcdn.com/avatars-JXZ1DXwMozQr1SdR-jyjyUw-large.jpg",
+        "comment": "yes pls",
         "trackTitle": "November Shift | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/novembershift",
         "trackThumb": "https://i1.sndcdn.com/artworks-eqytlq0iXbn5miAH-2yKomA-t500x500.jpg",
-        "date": "2026-11-15"
+        "date": "2026-11-23"
     },
     {
         "id": 89,
@@ -1124,10 +1124,10 @@ const communityReviews = [
     },
     {
         "id": 103,
-        "author": "Théodore Tulipe",
-        "username": "Théodore Tulipe",
-        "avatar": "https://i1.sndcdn.com/avatars-wR3bVqulHNz42dH9-7l5dYg-large.jpg",
-        "comment": "Such an impressive production, that was intense!! Well done guys ;)",
+        "author": "Sommelier",
+        "username": "Sommelier",
+        "avatar": "https://i1.sndcdn.com/avatars-8S7aaQiBt70qk7qT-lfZ2XA-large.jpg",
+        "comment": "Nice execution well done like It",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
@@ -1168,14 +1168,14 @@ const communityReviews = [
     },
     {
         "id": 107,
-        "author": "Brain Rot",
-        "username": "sanjock",
-        "avatar": "https://i1.sndcdn.com/avatars-LRv9v2q6GbfyNzvr-73uzyw-large.jpg",
-        "comment": "i think i found the perfect track for november",
+        "author": "Marcio Reis",
+        "username": "Reeis",
+        "avatar": "https://i1.sndcdn.com/avatars-mESAMtnB20DGKhO3-B4VEvw-large.jpg",
+        "comment": "Excelente os synths nessa track ! Coisa linda",
         "trackTitle": "November Shift | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/novembershift",
         "trackThumb": "https://i1.sndcdn.com/artworks-eqytlq0iXbn5miAH-2yKomA-t500x500.jpg",
-        "date": "2026-11-15"
+        "date": "2026-11-19"
     },
     {
         "id": 108,
@@ -1333,14 +1333,14 @@ const communityReviews = [
     },
     {
         "id": 122,
-        "author": "Tannova",
-        "username": "Tannova",
-        "avatar": "https://i1.sndcdn.com/avatars-FqOzJjgVNRqQF7s0-zOLqOA-large.jpg",
-        "comment": "his is epic man that kick really pops",
+        "author": "Théodore Tulipe",
+        "username": "Théodore Tulipe",
+        "avatar": "https://i1.sndcdn.com/avatars-wR3bVqulHNz42dH9-7l5dYg-large.jpg",
+        "comment": "Such an impressive production, that was intense!! Well done guys ;)",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
-        "date": "2026-12-19"
+        "date": "2026-12-20"
     },
     {
         "id": 123,
@@ -1377,14 +1377,14 @@ const communityReviews = [
     },
     {
         "id": 126,
-        "author": "Mimsoulrecords",
-        "username": "Mimsoulrecords",
-        "avatar": "https://i1.sndcdn.com/avatars-tiTK03DXlf9tOPw4-FA7bBQ-large.jpg",
-        "comment": "Dark melodic techno with a nice slow build, the atmosphere is great.",
+        "author": "Arshia Aali",
+        "username": "Vani$h",
+        "avatar": "https://i1.sndcdn.com/avatars-NdyInBShn0lBi4qh-ZvdB3w-large.jpg",
+        "comment": "Been searching for new sounds lately and this is exactly the kind of music I needed. Straight into my rotation.",
         "trackTitle": "November Shift | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/novembershift",
         "trackThumb": "https://i1.sndcdn.com/artworks-eqytlq0iXbn5miAH-2yKomA-t500x500.jpg",
-        "date": "2026-11-12"
+        "date": "2026-11-15"
     },
     {
         "id": 127,
@@ -1542,10 +1542,10 @@ const communityReviews = [
     },
     {
         "id": 141,
-        "author": "Igor Petrov",
-        "username": "IGOR SPARK",
-        "avatar": "https://i1.sndcdn.com/avatars-vxE80XedkWkbLhzC-9sDYdg-large.jpg",
-        "comment": "Interesting sound design on this track!) I love it!)",
+        "author": "Tannova",
+        "username": "Tannova",
+        "avatar": "https://i1.sndcdn.com/avatars-FqOzJjgVNRqQF7s0-zOLqOA-large.jpg",
+        "comment": "his is epic man that kick really pops",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
@@ -1586,14 +1586,14 @@ const communityReviews = [
     },
     {
         "id": 145,
-        "author": "ZARKK",
-        "username": "ZARKK",
-        "avatar": "https://i1.sndcdn.com/avatars-mfd3mpXMteFUQTCM-8cMDVQ-large.jpg",
-        "comment": "sSSsS NICE SONG, GOOD TRIP!! yeaa",
+        "author": "Brain Rot",
+        "username": "sanjock",
+        "avatar": "https://i1.sndcdn.com/avatars-LRv9v2q6GbfyNzvr-73uzyw-large.jpg",
+        "comment": "i think i found the perfect track for november",
         "trackTitle": "November Shift | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/novembershift",
         "trackThumb": "https://i1.sndcdn.com/artworks-eqytlq0iXbn5miAH-2yKomA-t500x500.jpg",
-        "date": "2026-11-11"
+        "date": "2026-11-15"
     },
     {
         "id": 146,
@@ -1751,10 +1751,10 @@ const communityReviews = [
     },
     {
         "id": 160,
-        "author": "Cna Beats",
-        "username": "CNA Beats Africa",
-        "avatar": "https://i1.sndcdn.com/avatars-ycsEyNVkR852G00W-yPglFA-large.jpg",
-        "comment": "AI or not you are the best.",
+        "author": "Igor Petrov",
+        "username": "IGOR SPARK",
+        "avatar": "https://i1.sndcdn.com/avatars-vxE80XedkWkbLhzC-9sDYdg-large.jpg",
+        "comment": "Interesting sound design on this track!) I love it!)",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
@@ -1795,14 +1795,14 @@ const communityReviews = [
     },
     {
         "id": 164,
-        "author": "DJ Hypnotic",
-        "username": "DJ Hypnotic",
-        "avatar": "https://i1.sndcdn.com/avatars-oEQ10QciFCeyyz2S-aHyQyA-large.jpg",
-        "comment": "whos on a shift my friend? :)",
+        "author": "Mimsoulrecords",
+        "username": "Mimsoulrecords",
+        "avatar": "https://i1.sndcdn.com/avatars-tiTK03DXlf9tOPw4-FA7bBQ-large.jpg",
+        "comment": "Dark melodic techno with a nice slow build, the atmosphere is great.",
         "trackTitle": "November Shift | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/novembershift",
         "trackThumb": "https://i1.sndcdn.com/artworks-eqytlq0iXbn5miAH-2yKomA-t500x500.jpg",
-        "date": "2026-11-11"
+        "date": "2026-11-12"
     },
     {
         "id": 165,
@@ -1949,10 +1949,10 @@ const communityReviews = [
     },
     {
         "id": 178,
-        "author": "light gal",
-        "username": "light gal",
-        "avatar": "https://i1.sndcdn.com/avatars-6dzs4awsWEyDnOey-FbAyBA-large.jpg",
-        "comment": "love the energy, will play this again",
+        "author": "Cna Beats",
+        "username": "CNA Beats Africa",
+        "avatar": "https://i1.sndcdn.com/avatars-ycsEyNVkR852G00W-yPglFA-large.jpg",
+        "comment": "AI or not you are the best.",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
@@ -1993,14 +1993,14 @@ const communityReviews = [
     },
     {
         "id": 182,
-        "author": "Zawley",
-        "username": "Zawley",
-        "avatar": "https://i1.sndcdn.com/avatars-4PaisTxd7L8DIyrL-6SCRzg-large.jpg",
-        "comment": "Got a nice rhythm to it for sure",
+        "author": "ZARKK",
+        "username": "ZARKK",
+        "avatar": "https://i1.sndcdn.com/avatars-mfd3mpXMteFUQTCM-8cMDVQ-large.jpg",
+        "comment": "sSSsS NICE SONG, GOOD TRIP!! yeaa",
         "trackTitle": "November Shift | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/novembershift",
         "trackThumb": "https://i1.sndcdn.com/artworks-eqytlq0iXbn5miAH-2yKomA-t500x500.jpg",
-        "date": "2026-11-10"
+        "date": "2026-11-11"
     },
     {
         "id": 183,
@@ -2147,14 +2147,14 @@ const communityReviews = [
     },
     {
         "id": 196,
-        "author": "RYZASOUND",
-        "username": "RYZASOUND",
-        "avatar": "https://i1.sndcdn.com/avatars-8GC4CHkfNrouK6gP-kMuVzg-large.jpg",
-        "comment": "Crazy track! Really dig it!",
+        "author": "light gal",
+        "username": "light gal",
+        "avatar": "https://i1.sndcdn.com/avatars-6dzs4awsWEyDnOey-FbAyBA-large.jpg",
+        "comment": "love the energy, will play this again",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
-        "date": "2026-12-18"
+        "date": "2026-12-19"
     },
     {
         "id": 197,
@@ -2191,14 +2191,14 @@ const communityReviews = [
     },
     {
         "id": 200,
-        "author": "kharsh hemdy",
-        "username": "Kharshemdy",
-        "avatar": "https://i1.sndcdn.com/avatars-EuA1uOilPoWQyLSg-O7LYKw-large.jpg",
-        "comment": "i love it",
+        "author": "DJ Hypnotic",
+        "username": "DJ Hypnotic",
+        "avatar": "https://i1.sndcdn.com/avatars-oEQ10QciFCeyyz2S-aHyQyA-large.jpg",
+        "comment": "whos on a shift my friend? :)",
         "trackTitle": "November Shift | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/novembershift",
         "trackThumb": "https://i1.sndcdn.com/artworks-eqytlq0iXbn5miAH-2yKomA-t500x500.jpg",
-        "date": "2026-11-10"
+        "date": "2026-11-11"
     },
     {
         "id": 201,
@@ -2345,10 +2345,10 @@ const communityReviews = [
     },
     {
         "id": 214,
-        "author": "Nice But Dim",
-        "username": "Nice But Dim",
-        "avatar": "https://i1.sndcdn.com/avatars-gtkxHdb19600yFeB-sqpQPQ-large.jpg",
-        "comment": "so good! 😎",
+        "author": "RYZASOUND",
+        "username": "RYZASOUND",
+        "avatar": "https://i1.sndcdn.com/avatars-8GC4CHkfNrouK6gP-kMuVzg-large.jpg",
+        "comment": "Crazy track! Really dig it!",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
@@ -2380,7 +2380,7 @@ const communityReviews = [
         "id": 217,
         "author": "SUPRIMO",
         "username": "SUPRIMO",
-        "avatar": "https://i1.sndcdn.com/avatars-r9u0XRz5x7dC7rJ8-NJ5j1Q-large.jpg",
+        "avatar": "https://i1.sndcdn.com/avatars-bUY5u9rAa1zsUgaR-Cymq6g-large.jpg",
         "comment": "Amazing bonus track, the drums sound soo good",
         "trackTitle": "The 5th Element (November Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/thefifth",
@@ -2389,10 +2389,10 @@ const communityReviews = [
     },
     {
         "id": 218,
-        "author": "Luovodifaberge",
-        "username": "Luovodifaberge",
-        "avatar": "https://i1.sndcdn.com/avatars-zyhlae8iPBwhabcu-63uPbw-large.jpg",
-        "comment": "great opening",
+        "author": "Zawley",
+        "username": "Zawley",
+        "avatar": "https://i1.sndcdn.com/avatars-4PaisTxd7L8DIyrL-6SCRzg-large.jpg",
+        "comment": "Got a nice rhythm to it for sure",
         "trackTitle": "November Shift | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/novembershift",
         "trackThumb": "https://i1.sndcdn.com/artworks-eqytlq0iXbn5miAH-2yKomA-t500x500.jpg",
@@ -2521,10 +2521,10 @@ const communityReviews = [
     },
     {
         "id": 230,
-        "author": "mobin gramo",
-        "username": "MobinGramo",
-        "avatar": "https://i1.sndcdn.com/avatars-oFQVyaVASkefUVGs-esm4xw-large.jpg",
-        "comment": "twilight so good music bro",
+        "author": "Nice But Dim",
+        "username": "Nice But Dim",
+        "avatar": "https://i1.sndcdn.com/avatars-gtkxHdb19600yFeB-sqpQPQ-large.jpg",
+        "comment": "so good! 😎",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
@@ -2565,10 +2565,10 @@ const communityReviews = [
     },
     {
         "id": 234,
-        "author": "Kirill Koles",
-        "username": "Kirill Vladimir Koles",
-        "avatar": "https://i1.sndcdn.com/avatars-MBKGm6S3Po3rAOI3-oDbPig-large.jpg",
-        "comment": "great lyrics, awesome song, great flow",
+        "author": "kharsh hemdy",
+        "username": "Kharshemdy",
+        "avatar": "https://i1.sndcdn.com/avatars-EuA1uOilPoWQyLSg-O7LYKw-large.jpg",
+        "comment": "i love it",
         "trackTitle": "November Shift | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/novembershift",
         "trackThumb": "https://i1.sndcdn.com/artworks-eqytlq0iXbn5miAH-2yKomA-t500x500.jpg",
@@ -2686,14 +2686,14 @@ const communityReviews = [
     },
     {
         "id": 245,
-        "author": "KRT Production",
-        "username": "Funkle Ace®",
-        "avatar": "https://i1.sndcdn.com/avatars-CYYkylqWgJGEb9kT-bQ4H6A-large.jpg",
-        "comment": "loving this ✨",
+        "author": "mobin gramo",
+        "username": "MobinGramo",
+        "avatar": "https://i1.sndcdn.com/avatars-oFQVyaVASkefUVGs-esm4xw-large.jpg",
+        "comment": "twilight so good music bro",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
     },
     {
         "id": 246,
@@ -2730,10 +2730,10 @@ const communityReviews = [
     },
     {
         "id": 249,
-        "author": "jean-Michel Regnault",
-        "username": "DJ BLUSH",
-        "avatar": "https://i1.sndcdn.com/avatars-L4ZbQPRD1iz9z63I-8Tziaw-large.jpg",
-        "comment": "quality 🔊",
+        "author": "Luovodifaberge",
+        "username": "Luovodifaberge",
+        "avatar": "https://i1.sndcdn.com/avatars-zyhlae8iPBwhabcu-63uPbw-large.jpg",
+        "comment": "great opening",
         "trackTitle": "November Shift | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/novembershift",
         "trackThumb": "https://i1.sndcdn.com/artworks-eqytlq0iXbn5miAH-2yKomA-t500x500.jpg",
@@ -2840,10 +2840,10 @@ const communityReviews = [
     },
     {
         "id": 259,
-        "author": "Balm Angel",
-        "username": "Balm Angel",
-        "avatar": "https://i1.sndcdn.com/avatars-001379431920-epwwj0-large.jpg",
-        "comment": "i rock with ur hit record",
+        "author": "KRT Production",
+        "username": "Funkle Ace®",
+        "avatar": "https://i1.sndcdn.com/avatars-CYYkylqWgJGEb9kT-bQ4H6A-large.jpg",
+        "comment": "loving this ✨",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
@@ -2884,14 +2884,14 @@ const communityReviews = [
     },
     {
         "id": 263,
-        "author": "Jah-Femi Telewa",
-        "username": "The Monstera Music Group by Jah-Femi Telewa",
-        "avatar": "https://i1.sndcdn.com/avatars-kcyvlX2mH9hj07uH-QOSBIQ-large.jpg",
-        "comment": "Clean tracks with clean lyrics needed … the separation of the living from the dead as began",
+        "author": "Kirill Koles",
+        "username": "Kirill Vladimir Koles",
+        "avatar": "https://i1.sndcdn.com/avatars-MBKGm6S3Po3rAOI3-oDbPig-large.jpg",
+        "comment": "great lyrics, awesome song, great flow",
         "trackTitle": "November Shift | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/novembershift",
         "trackThumb": "https://i1.sndcdn.com/artworks-eqytlq0iXbn5miAH-2yKomA-t500x500.jpg",
-        "date": "2026-11-09"
+        "date": "2026-11-10"
     },
     {
         "id": 264,
@@ -2972,14 +2972,14 @@ const communityReviews = [
     },
     {
         "id": 271,
-        "author": "Jah-Femi Telewa",
-        "username": "The Monstera Music Group by Jah-Femi Telewa",
-        "avatar": "https://i1.sndcdn.com/avatars-kcyvlX2mH9hj07uH-QOSBIQ-large.jpg",
-        "comment": "The lyrics are sick go you",
+        "author": "Balm Angel",
+        "username": "Balm Angel",
+        "avatar": "https://i1.sndcdn.com/avatars-001379431920-epwwj0-large.jpg",
+        "comment": "i rock with ur hit record",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
-        "date": "2026-12-16"
+        "date": "2026-12-17"
     },
     {
         "id": 272,
@@ -3016,14 +3016,14 @@ const communityReviews = [
     },
     {
         "id": 275,
-        "author": "Roman Zegbaum",
-        "username": "ElektRoman The Biomind",
-        "avatar": "https://i1.sndcdn.com/avatars-atk0GTkARMhOH1aK-LCWv2Q-large.jpg",
-        "comment": "This is some lovely synth pop",
+        "author": "jean-Michel Regnault",
+        "username": "DJ BLUSH",
+        "avatar": "https://i1.sndcdn.com/avatars-L4ZbQPRD1iz9z63I-8Tziaw-large.jpg",
+        "comment": "quality 🔊",
         "trackTitle": "November Shift | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/novembershift",
         "trackThumb": "https://i1.sndcdn.com/artworks-eqytlq0iXbn5miAH-2yKomA-t500x500.jpg",
-        "date": "2026-11-08"
+        "date": "2026-11-10"
     },
     {
         "id": 276,
@@ -3104,10 +3104,10 @@ const communityReviews = [
     },
     {
         "id": 283,
-        "author": "Matthew McGilvery",
-        "username": "Nctrnm",
-        "avatar": "https://i1.sndcdn.com/avatars-wXxNyDuIR4HW5Vj5-jYBnKg-large.jpg",
-        "comment": "HUGE ENERGY 💎",
+        "author": "Jah-Femi Telewa",
+        "username": "The Monstera Music Group by Jah-Femi Telewa",
+        "avatar": "https://i1.sndcdn.com/avatars-kcyvlX2mH9hj07uH-QOSBIQ-large.jpg",
+        "comment": "The lyrics are sick go you",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
@@ -3148,14 +3148,14 @@ const communityReviews = [
     },
     {
         "id": 287,
-        "author": "Arthur deBerardinis",
-        "username": "Sweetest Taboo",
-        "avatar": "https://i1.sndcdn.com/avatars-y5W0hRulWKHk1Hny-z97BUg-large.jpg",
-        "comment": "this has a strong vibe! brings me back!",
+        "author": "Jah-Femi Telewa",
+        "username": "The Monstera Music Group by Jah-Femi Telewa",
+        "avatar": "https://i1.sndcdn.com/avatars-kcyvlX2mH9hj07uH-QOSBIQ-large.jpg",
+        "comment": "Clean tracks with clean lyrics needed … the separation of the living from the dead as began",
         "trackTitle": "November Shift | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/novembershift",
         "trackThumb": "https://i1.sndcdn.com/artworks-eqytlq0iXbn5miAH-2yKomA-t500x500.jpg",
-        "date": "2026-11-08"
+        "date": "2026-11-09"
     },
     {
         "id": 288,
@@ -3236,10 +3236,10 @@ const communityReviews = [
     },
     {
         "id": 295,
-        "author": "Apollo",
-        "username": "Apollo",
-        "avatar": "https://i1.sndcdn.com/avatars-rcIB1qnlxnD9CVoZ-vDd7hw-large.jpg",
-        "comment": "i really enjoy this track keep it up this track is so original.",
+        "author": "Matthew McGilvery",
+        "username": "Nctrnm",
+        "avatar": "https://i1.sndcdn.com/avatars-wXxNyDuIR4HW5Vj5-jYBnKg-large.jpg",
+        "comment": "HUGE ENERGY 💎",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
@@ -3280,10 +3280,10 @@ const communityReviews = [
     },
     {
         "id": 299,
-        "author": "Integrity Creativity",
-        "username": "AFRICARE PRODUCTIONS",
-        "avatar": "https://i1.sndcdn.com/avatars-zzSGrxsrE7ozM2Wz-7EzBcg-large.jpg",
-        "comment": "serious vibes 🤩",
+        "author": "Roman Zegbaum",
+        "username": "ElektRoman The Biomind",
+        "avatar": "https://i1.sndcdn.com/avatars-atk0GTkARMhOH1aK-LCWv2Q-large.jpg",
+        "comment": "This is some lovely synth pop",
         "trackTitle": "November Shift | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/novembershift",
         "trackThumb": "https://i1.sndcdn.com/artworks-eqytlq0iXbn5miAH-2yKomA-t500x500.jpg",
@@ -3368,10 +3368,10 @@ const communityReviews = [
     },
     {
         "id": 307,
-        "author": "Luovodifaberge",
-        "username": "Luovodifaberge",
-        "avatar": "https://i1.sndcdn.com/avatars-zyhlae8iPBwhabcu-63uPbw-large.jpg",
-        "comment": "great tune",
+        "author": "Apollo",
+        "username": "Apollo",
+        "avatar": "https://i1.sndcdn.com/avatars-rcIB1qnlxnD9CVoZ-vDd7hw-large.jpg",
+        "comment": "i really enjoy this track keep it up this track is so original.",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
@@ -3412,14 +3412,14 @@ const communityReviews = [
     },
     {
         "id": 311,
-        "author": "Deep Progressive Future  House",
-        "username": "PAS-RISKY",
-        "avatar": "https://i1.sndcdn.com/avatars-V9FqSyln95OhccnB-UO9aKQ-large.jpg",
-        "comment": "Great work with  sunlime vocals!! superbe!! cheers !!",
+        "author": "Arthur deBerardinis",
+        "username": "Sweetest Taboo",
+        "avatar": "https://i1.sndcdn.com/avatars-y5W0hRulWKHk1Hny-z97BUg-large.jpg",
+        "comment": "this has a strong vibe! brings me back!",
         "trackTitle": "November Shift | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/novembershift",
         "trackThumb": "https://i1.sndcdn.com/artworks-eqytlq0iXbn5miAH-2yKomA-t500x500.jpg",
-        "date": "2026-11-07"
+        "date": "2026-11-08"
     },
     {
         "id": 312,
@@ -3500,10 +3500,10 @@ const communityReviews = [
     },
     {
         "id": 319,
-        "author": "KRT Production",
-        "username": "KRT Production",
-        "avatar": "https://i1.sndcdn.com/avatars-SXbacvZ3UrAOoI1K-QHyyFQ-large.jpg",
-        "comment": "this slaps 🔥",
+        "author": "Luovodifaberge",
+        "username": "Luovodifaberge",
+        "avatar": "https://i1.sndcdn.com/avatars-zyhlae8iPBwhabcu-63uPbw-large.jpg",
+        "comment": "great tune",
         "trackTitle": "Twilight (December Bonus Track)",
         "trackUrl": "https://soundcloud.com/theprojectdee/twilight",
         "trackThumb": "https://i1.sndcdn.com/artworks-ph0ePEtN1s5Vr47g-SlPfhA-t500x500.jpg",
@@ -3544,14 +3544,14 @@ const communityReviews = [
     },
     {
         "id": 323,
-        "author": "K N Z D 3 N",
-        "username": "KNZD3N",
-        "avatar": "https://i1.sndcdn.com/avatars-QMHtJQ3ap4NvOJJR-Wb0vzg-large.jpg",
-        "comment": "Beauty chords.  Vocals are smoith on top 👽🌊👽🌊",
+        "author": "Integrity Creativity",
+        "username": "AFRICARE PRODUCTIONS",
+        "avatar": "https://i1.sndcdn.com/avatars-zzSGrxsrE7ozM2Wz-7EzBcg-large.jpg",
+        "comment": "serious vibes 🤩",
         "trackTitle": "November Shift | Project Dee",
         "trackUrl": "https://soundcloud.com/theprojectdee/novembershift",
         "trackThumb": "https://i1.sndcdn.com/artworks-eqytlq0iXbn5miAH-2yKomA-t500x500.jpg",
-        "date": "2026-11-07"
+        "date": "2026-11-08"
     },
     {
         "id": 324,
