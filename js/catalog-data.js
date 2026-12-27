@@ -2,6 +2,15 @@
 const soundCloudCatalog = [
     {
         "id": null,
+        "title": "Northern Wind (See you in 2027)",
+        "sc_url": "https://soundcloud.com/theprojectdee/northernwind",
+        "yt_url": null,
+        "published": "2026-12-26",
+        "thumb": "https://raw.githubusercontent.com/prjdee/project-dee/main/assets/covers/sc-northernwind.jpg",
+        "genre": "Dance & EDM"
+    },
+    {
+        "id": null,
         "title": "Twilight (December Bonus Track)",
         "sc_url": "https://soundcloud.com/theprojectdee/twilight",
         "yt_url": null,
@@ -170,15 +179,6 @@ const soundCloudCatalog = [
         "published": "2026-05-24",
         "thumb": "https://raw.githubusercontent.com/prjdee/project-dee/main/assets/covers/sc-cover-06.jpg",
         "genre": "Electronic"
-    },
-    {
-        "id": "NiGySiGy6ik",
-        "title": "Silver Light",
-        "sc_url": "https://soundcloud.com/theprojectdee/silverlight",
-        "yt_url": null,
-        "published": "2026-05-05",
-        "thumb": "https://raw.githubusercontent.com/prjdee/project-dee/main/assets/covers/sc-cover-07.jpg",
-        "genre": "Deep House"
     }
 ];
 
