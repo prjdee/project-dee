@@ -185,161 +185,161 @@ const soundCloudCatalog = [
 const youtubeCatalog = [
     {
         "id": "vNDnCkfV3zM",
-        "title": "",
-        "full_title": "",
-        "published": "2026-01-01",
+        "title": "Northern Wind",
+        "full_title": "Northern Wind #edm #2027 #newyear",
+        "published": "2026-12-29",
         "thumb": "https://img.youtube.com/vi/vNDnCkfV3zM/hqdefault.jpg",
         "genre": "RELEASE"
     },
     {
         "id": "XObX9Sl8ag0",
-        "title": "",
-        "full_title": "",
-        "published": "2026-01-01",
+        "title": "Twilight   |",
+        "full_title": "Twilight   |    #ebm #midtempo #DarkElectro #steampunk #electronicmusic @prjdee",
+        "published": "2026-12-19",
         "thumb": "https://img.youtube.com/vi/XObX9Sl8ag0/hqdefault.jpg",
         "genre": "RELEASE"
     },
     {
         "id": "T7vcdfMLZMY",
-        "title": "",
-        "full_title": "",
-        "published": "2026-01-01",
+        "title": "Silentium | Lux Obscura",
+        "full_title": "Silentium | Lux Obscura #prjdee #edm #gothictechno #ebm #ebmmusic  #darktechno",
+        "published": "2026-12-04",
         "thumb": "https://img.youtube.com/vi/T7vcdfMLZMY/hqdefault.jpg",
         "genre": "RELEASE"
     },
     {
         "id": "MpTZ3gu-NeM",
-        "title": "",
-        "full_title": "",
-        "published": "2026-01-01",
+        "title": "The Jar of Anansi",
+        "full_title": "The Jar of Anansi #afrohouse  #deephouse  #electronicmusic #edm",
+        "published": "2026-11-15",
         "thumb": "https://img.youtube.com/vi/MpTZ3gu-NeM/hqdefault.jpg",
         "genre": "RELEASE"
     },
     {
         "id": "FSbLxn0IZ20",
-        "title": "",
-        "full_title": "",
-        "published": "2026-01-01",
+        "title": "Drifting the city | 2026  @prjdee",
+        "full_title": "Drifting the city | 2026  @prjdee #melodichouse #deephouse #melodicmusic #synthwave #nudisco",
+        "published": "2026-11-06",
         "thumb": "https://img.youtube.com/vi/FSbLxn0IZ20/hqdefault.jpg",
         "genre": "RELEASE"
     },
     {
         "id": "IZNAlgtPlyw",
-        "title": "",
-        "full_title": "",
-        "published": "2026-01-01",
+        "title": "November Shift",
+        "full_title": "November Shift #electronicmusic #downtempo #edm #edmmusic #prjdee @prjdee",
+        "published": "2026-11-01",
         "thumb": "https://img.youtube.com/vi/IZNAlgtPlyw/hqdefault.jpg",
         "genre": "RELEASE"
     },
     {
         "id": "QnPLIwVnV5E",
-        "title": "",
-        "full_title": "",
-        "published": "2026-01-01",
+        "title": "Spooky - Happy",
+        "full_title": "Spooky - Happy #halloween  #halloween2026  #ebm  #darkelectronic  @prjdee",
+        "published": "2026-10-14",
         "thumb": "https://img.youtube.com/vi/QnPLIwVnV5E/hqdefault.jpg",
         "genre": "RELEASE"
     },
     {
         "id": "fceglTwTINg",
-        "title": "",
-        "full_title": "",
-        "published": "2026-01-01",
+        "title": "Vertigine",
+        "full_title": "Vertigine #techno  #darktechno  #peaktimetechno  #industrialtechno  #Vertigine #edm",
+        "published": "2026-10-01",
         "thumb": "https://img.youtube.com/vi/fceglTwTINg/hqdefault.jpg",
         "genre": "RELEASE"
     },
     {
         "id": "JG0YfGxLw48",
-        "title": "",
-        "full_title": "",
-        "published": "2026-01-01",
+        "title": "CATS",
+        "full_title": "CATS  #edm  #edmmusic #melodictechno  #electronicmusic   #bigroom",
+        "published": "2026-09-21",
         "thumb": "https://img.youtube.com/vi/JG0YfGxLw48/hqdefault.jpg",
         "genre": "RELEASE"
     },
     {
         "id": "qCDsOK54jPA",
-        "title": "",
-        "full_title": "",
-        "published": "2026-01-01",
+        "title": "Japan Sinks",
+        "full_title": "Japan Sinks #cyberpunkmusic #edmmusic #edm #electronicmusic",
+        "published": "2026-09-07",
         "thumb": "https://img.youtube.com/vi/qCDsOK54jPA/hqdefault.jpg",
         "genre": "RELEASE"
     },
     {
         "id": "2BSCm67v8-w",
-        "title": "",
-        "full_title": "",
-        "published": "2026-01-01",
+        "title": "Threshold!",
+        "full_title": "Threshold! #progressivehouse #melodictechno #polyrhythms #newmusic #dance2026 @prjdee",
+        "published": "2026-08-25",
         "thumb": "https://img.youtube.com/vi/2BSCm67v8-w/hqdefault.jpg",
         "genre": "RELEASE"
     },
     {
         "id": "utZhZ3Ubsss",
-        "title": "",
-        "full_title": "",
-        "published": "2026-01-01",
+        "title": "Before the Floor Shakes |",
+        "full_title": "Before the Floor Shakes | #dancemusic  #trancemusic  #electronicmusic #summer2026",
+        "published": "2026-08-15",
         "thumb": "https://img.youtube.com/vi/utZhZ3Ubsss/hqdefault.jpg",
         "genre": "RELEASE"
     },
     {
         "id": "aAHWUcpEeKc",
-        "title": "",
-        "full_title": "",
-        "published": "2026-01-01",
+        "title": "Catch the Sun",
+        "full_title": "Catch the Sun #summer2026 #uplifting #edm",
+        "published": "2026-08-11",
         "thumb": "https://img.youtube.com/vi/aAHWUcpEeKc/hqdefault.jpg",
         "genre": "RELEASE"
     },
     {
         "id": "5qegZ_NBvqI",
-        "title": "",
-        "full_title": "",
-        "published": "2026-01-01",
+        "title": "Honey and the Tide",
+        "full_title": "Honey and the Tide #deephouse #melodictechno #ethnoedm #organichouse  #anjunadeep #afterlife",
+        "published": "2026-07-31",
         "thumb": "https://img.youtube.com/vi/5qegZ_NBvqI/hqdefault.jpg",
         "genre": "RELEASE"
     },
     {
         "id": "zmMbdhg6nn0",
-        "title": "",
-        "full_title": "",
-        "published": "2026-01-01",
+        "title": "Come to Dubai  (Habibi)",
+        "full_title": "Come to Dubai  (Habibi) #dubailife #dubaimarinabeach #mydubai #dancemusic #dubainightlife #dubai",
+        "published": "2026-07-18",
         "thumb": "https://img.youtube.com/vi/zmMbdhg6nn0/hqdefault.jpg",
         "genre": "RELEASE"
     },
     {
         "id": "FVJ_vvxKILo",
-        "title": "",
-        "full_title": "",
-        "published": "2026-01-01",
+        "title": "THE GRID (Mix)",
+        "full_title": "THE GRID (Mix) #edm  #technomusic  #technodance  #dance2026  #summer2026  ‪@prjdee‬",
+        "published": "2026-06-30",
         "thumb": "https://img.youtube.com/vi/FVJ_vvxKILo/hqdefault.jpg",
-        "genre": "RELEASE"
+        "genre": "MIX"
     },
     {
         "id": "jWlCvzgN_xE",
-        "title": "",
-        "full_title": "",
-        "published": "2026-01-01",
+        "title": "🌅 Angel of Light",
+        "full_title": "🌅 Angel of Light #progressivehouse #edm #newmusic #nordicvibes #prjdee",
+        "published": "2026-06-01",
         "thumb": "https://img.youtube.com/vi/jWlCvzgN_xE/hqdefault.jpg",
         "genre": "RELEASE"
     },
     {
         "id": "NiGySiGy6ik",
-        "title": "",
-        "full_title": "",
-        "published": "2026-01-01",
+        "title": "C60 -",
+        "full_title": "C60 - #popitaliano #urbanpop @prjdee",
+        "published": "2026-05-03",
         "thumb": "https://img.youtube.com/vi/NiGySiGy6ik/hqdefault.jpg",
         "genre": "RELEASE"
     },
     {
         "id": "NQmDbgjFzq4",
-        "title": "",
-        "full_title": "",
-        "published": "2026-01-01",
+        "title": "ThePressure",
+        "full_title": "ThePressure #edm #edmmusic #electronic #prjdee",
+        "published": "2026-04-25",
         "thumb": "https://img.youtube.com/vi/NQmDbgjFzq4/hqdefault.jpg",
         "genre": "RELEASE"
     },
     {
         "id": "0h2rGTagQCk",
-        "title": "",
-        "full_title": "",
-        "published": "2026-01-01",
+        "title": "The Pulse!",
+        "full_title": "The Pulse!",
+        "published": "2026-04-14",
         "thumb": "https://img.youtube.com/vi/0h2rGTagQCk/hqdefault.jpg",
         "genre": "RELEASE"
     }
